@@ -22,14 +22,6 @@ DI-M-L24-1000M,ViT-L/16（MoE-FFN）,DINOv2+iBOT（MoE）,1000,PCam,balanced acc
 DI-M-L24-1000M,ViT-L/16（MoE-FFN）,DINOv2+iBOT（MoE）,1000,CRC-100K,balanced accuracy（macro 平均の MulticlassAccuracy）,CLS,0.9382,,,1
 DI-M-L24-1000M,ViT-L/16（MoE-FFN）,DINOv2+iBOT（MoE）,1000,Camelyon16（Small）,balanced accuracy,CLS,0.8482,,,1
 DI-M-L24-1000M,ViT-L/16（MoE-FFN）,DINOv2+iBOT（MoE）,1000,PANDA（Small）,balanced accuracy（macro 平均の MulticlassAccuracy）,CLS,0.6588,,,1
-DI-D-S12-50M-P14-K1024-SQ50,ViT-S/14,DINOv2+iBOT（CAPI 型に部品を揃えた版）,50,PCam,balanced accuracy,CLS,0.8950,,,1
-DI-D-S12-50M-P14-K1024-SQ50,ViT-S/14,DINOv2+iBOT（CAPI 型に部品を揃えた版）,50,PCam,balanced accuracy,パッチトークンの平均,0.8967,,,1
-DI-D-S12-50M-P14-K1024-SQ50,ViT-S/14,DINOv2+iBOT（CAPI 型に部品を揃えた版）,50,CRC-100K,balanced accuracy（macro 平均の MulticlassAccuracy）,CLS,0.9499,,,1
-DI-D-S12-50M-P14-K1024-SQ50,ViT-S/14,DINOv2+iBOT（CAPI 型に部品を揃えた版）,50,CRC-100K,balanced accuracy（macro 平均の MulticlassAccuracy）,パッチトークンの平均,0.9429,,,1
-DI-D-S12-50M-P14-K1024-SQ50,ViT-S/14,DINOv2+iBOT（CAPI 型に部品を揃えた版）,50,Camelyon16（Small）,balanced accuracy,CLS,0.7775,,,1
-DI-D-S12-50M-P14-K1024-SQ50,ViT-S/14,DINOv2+iBOT（CAPI 型に部品を揃えた版）,50,Camelyon16（Small）,balanced accuracy,パッチトークンの平均,0.7891,,,1
-DI-D-S12-50M-P14-K1024-SQ50,ViT-S/14,DINOv2+iBOT（CAPI 型に部品を揃えた版）,50,PANDA（Small）,balanced accuracy（macro 平均の MulticlassAccuracy）,CLS,0.6066,,,1
-DI-D-S12-50M-P14-K1024-SQ50,ViT-S/14,DINOv2+iBOT（CAPI 型に部品を揃えた版）,50,PANDA（Small）,balanced accuracy（macro 平均の MulticlassAccuracy）,パッチトークンの平均,0.6135,,,1
 CA-D-S12-165M,ViT-S/14,CAPI 型,165,PCam,balanced accuracy,predictor で束ねた表現,0.8600,,,1
 CA-D-S12-165M,ViT-S/14,CAPI 型,165,PCam,balanced accuracy,パッチトークンの平均,0.8909,,,1
 CA-D-S12-165M,ViT-S/14,CAPI 型,165,CRC-100K,balanced accuracy（macro 平均の MulticlassAccuracy）,predictor で束ねた表現,0.9344,,,1
@@ -38,14 +30,6 @@ CA-D-S12-165M,ViT-S/14,CAPI 型,165,Camelyon16（Small）,balanced accuracy,pred
 CA-D-S12-165M,ViT-S/14,CAPI 型,165,Camelyon16（Small）,balanced accuracy,パッチトークンの平均,0.7872,,,1
 CA-D-S12-165M,ViT-S/14,CAPI 型,165,PANDA（Small）,balanced accuracy（macro 平均の MulticlassAccuracy）,predictor で束ねた表現,0.5754,,,1
 CA-D-S12-165M,ViT-S/14,CAPI 型,165,PANDA（Small）,balanced accuracy（macro 平均の MulticlassAccuracy）,パッチトークンの平均,0.6065,,,1
-CA-D-S12-165M-seed2,ViT-S/14,CAPI 型,165,PCam,balanced accuracy,predictor で束ねた表現,0.8677,,,1
-CA-D-S12-165M-seed2,ViT-S/14,CAPI 型,165,PCam,balanced accuracy,パッチトークンの平均,0.8981,,,1
-CA-D-S12-165M-seed2,ViT-S/14,CAPI 型,165,CRC-100K,balanced accuracy（macro 平均の MulticlassAccuracy）,predictor で束ねた表現,0.9411,,,1
-CA-D-S12-165M-seed2,ViT-S/14,CAPI 型,165,CRC-100K,balanced accuracy（macro 平均の MulticlassAccuracy）,パッチトークンの平均,0.9542,,,1
-CA-D-S12-165M-seed2,ViT-S/14,CAPI 型,165,Camelyon16（Small）,balanced accuracy,predictor で束ねた表現,0.7585,,,1
-CA-D-S12-165M-seed2,ViT-S/14,CAPI 型,165,Camelyon16（Small）,balanced accuracy,パッチトークンの平均,0.7795,,,1
-CA-D-S12-165M-seed2,ViT-S/14,CAPI 型,165,PANDA（Small）,balanced accuracy（macro 平均の MulticlassAccuracy）,predictor で束ねた表現,0.6067,,,1
-CA-D-S12-165M-seed2,ViT-S/14,CAPI 型,165,PANDA（Small）,balanced accuracy（macro 平均の MulticlassAccuracy）,パッチトークンの平均,0.6268,,,1
 CA-D-S12-330M,ViT-S/14,CAPI 型,330,PCam,balanced accuracy,predictor で束ねた表現,0.8643,,,1
 CA-D-S12-330M,ViT-S/14,CAPI 型,330,PCam,balanced accuracy,パッチトークンの平均,0.8830,,,1
 CA-D-S12-330M,ViT-S/14,CAPI 型,330,CRC-100K,balanced accuracy（macro 平均の MulticlassAccuracy）,predictor で束ねた表現,0.9210,,,1
@@ -132,15 +116,6 @@ DI-M-L24-1000M,ViT-L/16（MoE-FFN）,DINOv2+iBOT（MoE）,1000,SegPath 形質細
 DI-M-L24-1000M,ViT-L/16（MoE-FFN）,DINOv2+iBOT（MoE）,1000,SegPath リンパ球,Dice,パッチトークン（トークンごとの線形）,0.1615,,,1
 DI-M-L24-1000M,ViT-L/16（MoE-FFN）,DINOv2+iBOT（MoE）,1000,SegPath 内皮,Dice,パッチトークン（トークンごとの線形）,0.1867,,,1
 DI-M-L24-1000M,ViT-L/16（MoE-FFN）,DINOv2+iBOT（MoE）,1000,SegPath 8 課題の平均,Dice,パッチトークン（トークンごとの線形）,0.3279,,,1
-DI-D-S12-50M-P14-K1024-SQ50,ViT-S/14,DINOv2+iBOT（CAPI 型に部品を揃えた版）,50,SegPath 上皮,Dice,パッチトークン（トークンごとの線形）,0.7725,,,1
-DI-D-S12-50M-P14-K1024-SQ50,ViT-S/14,DINOv2+iBOT（CAPI 型に部品を揃えた版）,50,SegPath 平滑筋,Dice,パッチトークン（トークンごとの線形）,0.3614,,,1
-DI-D-S12-50M-P14-K1024-SQ50,ViT-S/14,DINOv2+iBOT（CAPI 型に部品を揃えた版）,50,SegPath 赤血球,Dice,パッチトークン（トークンごとの線形）,0.4233,,,1
-DI-D-S12-50M-P14-K1024-SQ50,ViT-S/14,DINOv2+iBOT（CAPI 型に部品を揃えた版）,50,SegPath 白血球,Dice,パッチトークン（トークンごとの線形）,0.2958,,,1
-DI-D-S12-50M-P14-K1024-SQ50,ViT-S/14,DINOv2+iBOT（CAPI 型に部品を揃えた版）,50,SegPath 骨髄系,Dice,パッチトークン（トークンごとの線形）,0.0395,,,1
-DI-D-S12-50M-P14-K1024-SQ50,ViT-S/14,DINOv2+iBOT（CAPI 型に部品を揃えた版）,50,SegPath 形質細胞,Dice,パッチトークン（トークンごとの線形）,0.1644,,,1
-DI-D-S12-50M-P14-K1024-SQ50,ViT-S/14,DINOv2+iBOT（CAPI 型に部品を揃えた版）,50,SegPath リンパ球,Dice,パッチトークン（トークンごとの線形）,0.1370,,,1
-DI-D-S12-50M-P14-K1024-SQ50,ViT-S/14,DINOv2+iBOT（CAPI 型に部品を揃えた版）,50,SegPath 内皮,Dice,パッチトークン（トークンごとの線形）,0.0573,,,1
-DI-D-S12-50M-P14-K1024-SQ50,ViT-S/14,DINOv2+iBOT（CAPI 型に部品を揃えた版）,50,SegPath 8 課題の平均,Dice,パッチトークン（トークンごとの線形）,0.2814,,,1
 CA-D-S12-165M,ViT-S/14,CAPI 型,165,SegPath 上皮,Dice,パッチトークン（トークンごとの線形）,0.7675,,,1
 CA-D-S12-165M,ViT-S/14,CAPI 型,165,SegPath 平滑筋,Dice,パッチトークン（トークンごとの線形）,0.3251,,,1
 CA-D-S12-165M,ViT-S/14,CAPI 型,165,SegPath 赤血球,Dice,パッチトークン（トークンごとの線形）,0.4278,,,1
@@ -150,15 +125,6 @@ CA-D-S12-165M,ViT-S/14,CAPI 型,165,SegPath 形質細胞,Dice,パッチトーク
 CA-D-S12-165M,ViT-S/14,CAPI 型,165,SegPath リンパ球,Dice,パッチトークン（トークンごとの線形）,0.1498,,,1
 CA-D-S12-165M,ViT-S/14,CAPI 型,165,SegPath 内皮,Dice,パッチトークン（トークンごとの線形）,0.0563,,,1
 CA-D-S12-165M,ViT-S/14,CAPI 型,165,SegPath 8 課題の平均,Dice,パッチトークン（トークンごとの線形）,0.2689,,,1
-CA-D-S12-165M-seed2,ViT-S/14,CAPI 型,165,SegPath 上皮,Dice,パッチトークン（トークンごとの線形）,0.7682,,,1
-CA-D-S12-165M-seed2,ViT-S/14,CAPI 型,165,SegPath 平滑筋,Dice,パッチトークン（トークンごとの線形）,0.3147,,,1
-CA-D-S12-165M-seed2,ViT-S/14,CAPI 型,165,SegPath 赤血球,Dice,パッチトークン（トークンごとの線形）,0.4280,,,1
-CA-D-S12-165M-seed2,ViT-S/14,CAPI 型,165,SegPath 白血球,Dice,パッチトークン（トークンごとの線形）,0.2586,,,1
-CA-D-S12-165M-seed2,ViT-S/14,CAPI 型,165,SegPath 骨髄系,Dice,パッチトークン（トークンごとの線形）,0.0144,,,1
-CA-D-S12-165M-seed2,ViT-S/14,CAPI 型,165,SegPath 形質細胞,Dice,パッチトークン（トークンごとの線形）,0.1223,,,1
-CA-D-S12-165M-seed2,ViT-S/14,CAPI 型,165,SegPath リンパ球,Dice,パッチトークン（トークンごとの線形）,0.1494,,,1
-CA-D-S12-165M-seed2,ViT-S/14,CAPI 型,165,SegPath 内皮,Dice,パッチトークン（トークンごとの線形）,0.0551,,,1
-CA-D-S12-165M-seed2,ViT-S/14,CAPI 型,165,SegPath 8 課題の平均,Dice,パッチトークン（トークンごとの線形）,0.2638,,,1
 CA-D-S12-330M,ViT-S/14,CAPI 型,330,SegPath 上皮,Dice,パッチトークン（トークンごとの線形）,0.7673,,,1
 CA-D-S12-330M,ViT-S/14,CAPI 型,330,SegPath 平滑筋,Dice,パッチトークン（トークンごとの線形）,0.3211,,,1
 CA-D-S12-330M,ViT-S/14,CAPI 型,330,SegPath 赤血球,Dice,パッチトークン（トークンごとの線形）,0.4222,,,1
@@ -239,8 +205,6 @@ Virchow2,ViT-H/14,公開の病理基盤モデル（配布の重み）,,TCGA が�
 Virchow2,ViT-H/14,公開の病理基盤モデル（配布の重み）,,"SegPath 軽い版（学習 2,000・評価 400 枚，8 課題の平均）",Dice,パッチトークン（トークンごとの線形）,0.3642,,,1
 CA-D-S12-165M,ViT-S/14,CAPI 型,165,TCGA がん種の k 近傍（ホールドアウト，32 がん種，k=20，4 倍率の平均）,がん種ごとの正解率の平均,predictor で束ねた表現,0.1895,,,1
 CA-D-S12-165M,ViT-S/14,CAPI 型,165,"SegPath 軽い版（学習 2,000・評価 400 枚，8 課題の平均）",Dice,パッチトークン（トークンごとの線形）,0.2700,,,1
-CA-D-S12-165M-seed2,ViT-S/14,CAPI 型,165,TCGA がん種の k 近傍（ホールドアウト，32 がん種，k=20，4 倍率の平均）,がん種ごとの正解率の平均,predictor で束ねた表現,0.1973,,,1
-CA-D-S12-165M-seed2,ViT-S/14,CAPI 型,165,"SegPath 軽い版（学習 2,000・評価 400 枚，8 課題の平均）",Dice,パッチトークン（トークンごとの線形）,0.2696,,,1
 CA-D-S12-330M,ViT-S/14,CAPI 型,330,TCGA がん種の k 近傍（ホールドアウト，32 がん種，k=20，4 倍率の平均）,がん種ごとの正解率の平均,predictor で束ねた表現,0.2297,,,1
 CA-D-S12-330M,ViT-S/14,CAPI 型,330,"SegPath 軽い版（学習 2,000・評価 400 枚，8 課題の平均）",Dice,パッチトークン（トークンごとの線形）,0.2746,,,1
 CA-D-B12-330M,ViT-B/14,CAPI 型,330,TCGA がん種の k 近傍（ホールドアウト，32 がん種，k=20，4 倍率の平均）,がん種ごとの正解率の平均,predictor で束ねた表現,0.2870,,,1
@@ -251,5 +215,3 @@ CA-D-B12-660M,ViT-B/14,CAPI 型,660,TCGA がん種の k 近傍（ホールドア
 CA-D-B12-660M,ViT-B/14,CAPI 型,660,"SegPath 軽い版（学習 2,000・評価 400 枚，8 課題の平均）",Dice,パッチトークン（トークンごとの線形）,0.3201,,,1
 CA-D-L24-3250M,ViT-L/14,"CAPI 型（予定 3,250M の途中で停止）",2015.1,TCGA がん種の k 近傍（ホールドアウト，32 がん種，k=20，4 倍率の平均）,がん種ごとの正解率の平均,predictor で束ねた表現,0.5767,,,1
 CA-D-L24-3250M,ViT-L/14,"CAPI 型（予定 3,250M の途中で停止）",1950.0,"SegPath 軽い版（学習 2,000・評価 400 枚，8 課題の平均）",Dice,パッチトークン（トークンごとの線形）,0.3366,,,1
-DI-D-S12-50M-P14-K1024-SQ50,ViT-S/14,DINOv2+iBOT（CAPI 型に部品を揃えた版）,50,TCGA がん種の k 近傍（ホールドアウト，32 がん種，k=20，4 倍率の平均）,がん種ごとの正解率の平均,CLS,0.4537,,,1
-DI-D-S12-50M-P14-K1024-SQ50,ViT-S/14,DINOv2+iBOT（CAPI 型に部品を揃えた版）,50,TCGA がん種の k 近傍（ホールドアウト，32 がん種，k=20，4 倍率の平均）,がん種ごとの正解率の平均,パッチトークンの平均,0.3240,,,1

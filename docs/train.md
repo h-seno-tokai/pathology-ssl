@@ -9,14 +9,14 @@
 |---|---|
 | `configs/train/base.yaml` | CAPI 型（`ssl.method: ca`）の共通の値．dense の ViT-S/14，2 次元の RoPE，register 16 |
 | `configs/train/ca-d-s12-50m-rope-b256.yaml` | 探索の基準にした CAPI 型 ViT-S の 50M サンプルの学習 |
-| `configs/train/scale/` | 計算量をそろえた CAPI 型の学習（ViT-S 165M・330M，ViT-B 330M・660M，ViT-L 3,250M，乱数を変えた 2 本） |
+| `configs/train/scale/` | 計算量をそろえた CAPI 型の学習（ViT-S 165M・330M，ViT-B 330M・660M，ViT-L 3,250M，乱数を変えた ViT-B 330M の 2 本目） |
 | `configs/train/dino/base.yaml` | DINOv2＋iBOT（`ssl.method: dino`）の共通の値 |
-| `configs/train/dino/di-d-*-p14-k1024-sq50.yaml` | 部品を CAPI 型に揃えた DINOv2＋iBOT（ViT-S 50M，ViT-B 100M） |
+| `configs/train/dino/di-d-*-p14-k1024-sq50.yaml` | パッチ 14，2 次元の RoPE，プロトタイプ 1,024 個の DINOv2＋iBOT（ViT-S 50M，ViT-B 100M） |
 | `configs/train/sweep/` | CAPI 型の探索の 320 本（ViT-S，各 50M サンプル．うち τs < τt の 13 本は学習していない） |
 
 学習の名前は `<方法>-<D/M>-<大きさと深さ>-<サンプル数>-<その他>` の形にそろえている．
 方法は CA（CAPI 型），DI（DINOv2＋iBOT），IJ（I-JEPA），D は dense，M は MoE，大きさと深さは S12（ViT-S，12 ブロック），B12，L24．
-例: `CA-D-S12-165M`，`DI-D-S12-50M-P14-K1024-SQ50`．
+例: `CA-D-S12-165M`，`DI-D-B12-100M`．
 
 データの場所は `paths.data_root` に与える（[data.md](data.md) の作業ディレクトリ）．`paths.*` の相対パスはリポジトリの根から読む．
 手元の環境だけの値は，同じディレクトリの `base.local.yaml`（追跡しない）に書くと重ねて読まれる．
