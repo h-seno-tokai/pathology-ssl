@@ -137,6 +137,15 @@ def state_digest(state: dict) -> dict:
     return {k: digest(v) for k, v in state.items() if isinstance(v, torch.Tensor)}
 
 
+# 近さで比べるときの，MoE の振り分けの統計（``moe/`` の記録: 専門家ごとの負荷の変動係数・最大・最小，エントロピーなど）の
+# 相対の許容．振り分けは上位 k 個の選択なので，丸めの差で 1 つのトークンの行き先が入れ替わると負荷の値が飛ぶ（ほかの記録の
+# ように丸めの大きさでは収まらない）．例えば ca_m12_plus では専門家 1 つあたりの割り当ては平均 51 で，1 つの入れ替わりで
+# 負荷の最大・最小は平均の 1/51（約 2 %）動き，変動係数は最大で 1.5 % ほど動く．別の CPU と版では変動係数が 0.25 % ずれた．2e-2 は
+# 1 つの入れ替わりをおおむね通す大きさ．振り分けの回帰は，同じ系統の重み・更新の差・評価の出力（ほかの記録とともに 1e-3 の
+# まま）が捕まえる．
+MOE_SCALAR_RTOL = 2e-2
+
+
 def close(a: dict, b: dict, rtol: float = 1e-3, atol: float = 1e-4) -> bool:
     """要約が近いか（ハッシュが違うときに，数値の丸めのずれか，違う値かを分ける）．和は絶対値の和に対する比で比べる
     （打ち消し合って 0 に近い和でも，丸めのずれを近いとみなす）．"""
@@ -509,6 +518,7 @@ def read(path: Path) -> dict:
 
 
 EXACT_SCALARS = ("sched/",)  # Python で計算する値（環境によらずビット単位で同じはず）
+MOE_SCALARS = ("moe/",)  # 近さで比べるとき ``MOE_SCALAR_RTOL`` で比べる記録
 
 
 def compare(want: dict, got: dict, tolerant: bool) -> tuple[list[str], list[str]]:
@@ -517,25 +527,26 @@ def compare(want: dict, got: dict, tolerant: bool) -> tuple[list[str], list[str]
     ``tolerant`` が偽なら，ハッシュの違いはすべて違う所（近いものには「（近い）」を付ける）．真なら（基準と環境が違い，
     明示して近さで比べるとき），初期の重み・記録・AdamW の状態・評価の出力は要約が近ければ通し，3 回の後の重みは
     更新の差（後 − 初期）の要約で比べる．``sched/`` の記録と，群の lr・weight decay・倍率は常にビット単位で比べる．
+    ``moe/`` の記録は，近さで比べるとき相対の許容を ``MOE_SCALAR_RTOL`` に広げる．
     """
     diff: list[str] = []
     near: list[str] = []
 
-    def leaf(where: str, a: dict | None, b: dict | None, exact: bool = False) -> None:
+    def leaf(where: str, a: dict | None, b: dict | None, exact: bool = False, loose: bool = False) -> None:
         if a is None or b is None:
             diff.append(f"{where}: {'基準にない' if a is None else '今の値にない'}")
         elif a["sha"] != b["sha"]:
             msg = f"{where}: sum {a['sum']!r} → {b['sum']!r}，abs_max {a['abs_max']!r} → {b['abs_max']!r}"
-            if close(a, b) and not exact:
+            if (close(a, b, rtol=MOE_SCALAR_RTOL) if loose else close(a, b)) and not exact:
                 near.append(msg + "（近い）")
             else:
                 diff.append(msg)
 
-    def table(where: str, a: dict, b: dict, rename=None, exact=lambda k: False) -> None:
+    def table(where: str, a: dict, b: dict, rename=None, exact=lambda k: False, loose=lambda k: False) -> None:
         rename = rename or (lambda k: k)
         b2 = dict(b)
         for k, v in a.items():
-            leaf(f"{where}/{k}", v, b2.pop(rename(k), None), exact(k))
+            leaf(f"{where}/{k}", v, b2.pop(rename(k), None), exact(k), loose(k))
         for k in b2:
             diff.append(f"{where}/{k}: 基準にない")
 
@@ -551,7 +562,8 @@ def compare(want: dict, got: dict, tolerant: bool) -> tuple[list[str], list[str]
     if len(want["steps"]) != len(got["steps"]):
         diff.append(f"steps: {len(want['steps'])} → {len(got['steps'])}")
     for i, (a, b) in enumerate(zip(want["steps"], got["steps"])):
-        table(f"step{i}/scalars", a["scalars"], b["scalars"], exact=lambda k: k.startswith(EXACT_SCALARS))
+        table(f"step{i}/scalars", a["scalars"], b["scalars"], exact=lambda k: k.startswith(EXACT_SCALARS),
+              loose=lambda k: tolerant and k.startswith(MOE_SCALARS))
         table(f"step{i}/tables", a["tables"], b["tables"])
     wo, go = want["optimizer"], dict(got["optimizer"])
     for name, a in wo.items():

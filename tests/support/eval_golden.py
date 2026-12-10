@@ -1,7 +1,21 @@
 """評価の回帰の基準（``tests/golden/eval/<名前>.json``）: 評価の試験が出した数値・表・ファイルの要約（値のハッシュ）．
 
 基準はコードを変えてから作り直さない．作るときは，基準にするコードの src を ``PYTHONPATH`` に置き，環境変数 ``PATHSSL_EVAL_GOLDEN_WRITE=1`` で評価の試験を回す（``check`` が基準を書く）．ふだんは
-``check`` が基準と比べる（基準が無ければ失敗）．値はビット単位で比べる（浮動小数は IEEE の表現のハッシュ）．
+``check`` が基準と比べる（基準が無ければ失敗）．値はビット単位で比べる（浮動小数は IEEE の表現の 16 進の文字列）．
+
+``PATHSSL_GOLDEN_TOLERANT=1`` を与えたときだけ（``PATHSSL_GOLDEN_STRICT=1`` があればビット単位のまま），学習の基準
+（``tests/golden/<系統>.json``）と同じく近さで比べる（``_near``）．CPU の命令セットや PyTorch・NumPy・scikit-learn の版が
+違うと，和の順や反復の解の丸めが変わり，末尾のビットがずれるため．近さで比べるときも，少なくとも次は確かめる．
+
+- 構造: 辞書のキー（出たファイルの名前，表の列と記録の項目の名前），リストの長さ
+- 型と形: 表の列の名前と行の数，テンソル・配列の型と形，ファイルの種類（要約の形）
+- 整数，真偽，None，ハッシュでない文字列（ラベル，選んだモデルの名前など）は一致
+- 浮動小数（``{"float": ...}``）は数に戻して，相対と絶対の許容の中にあること（``FLOAT_RTOL``，``FLOAT_ATOL``．正則化の
+  弱い C（C > 1）で学習した線形の識別器の検証の値は ``WEAK_C_RTOL``）
+
+表・配列・テンソル・ファイルのバイト列のハッシュ（``sha``，``bytes``，``text``，tar の中のファイル）は，近さを測れないので
+比べない（違っても通す）．その中身の数値は，同じ試験が記録する浮動小数の要約（損失の推移，選んだ C と検証の値など）と，
+各試験の中の assert が支える．
 
 ファイルの要約: parquet と csv は表の文字列，json は正規化した文字列，``.pt`` は中身（テンソルは型・形・バイト列），
 tar は中のファイルの名前とバイト列．実行の場所の絶対パスは ``<root>`` に置き換え，計った時間の列とキー（``VOLATILE``）は除く．
@@ -11,7 +25,9 @@ from __future__ import annotations
 
 import hashlib
 import json
+import math
 import os
+import re
 import tarfile
 from pathlib import Path
 from typing import Any
@@ -23,6 +39,20 @@ EVAL_DIR = Path(__file__).resolve().parents[1] / "golden" / "eval"
 WRITE_ENV = "PATHSSL_EVAL_GOLDEN_WRITE"
 HASH_CHARS = 24
 VOLATILE = ("seconds", "time", "elapsed", "commit")  # 計った時間とコードのコミットの列とキー（要約から除く）
+TOLERANT_ENV, STRICT_ENV = "PATHSSL_GOLDEN_TOLERANT", "PATHSSL_GOLDEN_STRICT"
+
+# 近さで比べるときの浮動小数の許容（|a − b| ≤ rtol · max(|a|, |b|) + atol）．
+# 別の CPU と版で出た差は，損失の推移，計数の誤差，報告の値，選んだ C の検証の値で相対 1.5e-5 以下だった（float32 の丸めが
+# 数回の更新で積もった大きさ）．相対 1e-3（学習の基準の ``close`` と同じ）はその 50 倍ほどの余裕を持ちつつ，値が 0.1 % を
+# 超えて変わる回帰を捕まえる．絶対の 1e-6 は 0 に近い値（差の指標など）のため．
+FLOAT_RTOL, FLOAT_ATOL = 1e-3, 1e-6
+# 正則化の弱い C（C > 1）で学習した線形の識別器の検証の値．反復の回数の上限で止まる（収束しない）ので，丸めの差が解の
+# 違いに育つ．別の CPU と版で C = 100 の Dice が相対 1.5 % ずれた．この値だけ相対 5e-2（観測の 3 倍ほど）で比べ，5 % を
+# 超える変化（識別器が壊れたなど）を捕まえる．選ばれた C と，C ≤ 1 の値は ``FLOAT_RTOL`` のまま比べるので，識別器と評価の
+# 細かい回帰はそちらで捕まえる．
+WEAK_C_RTOL = 5e-2
+_WEAK_C = re.compile(r"/val_dice/([^/]+)/float$")
+HASH_KEYS = ("sha", "bytes", "text")  # 値の要約のハッシュ（近さを測れない）
 
 
 def _volatile(k) -> bool:
@@ -120,24 +150,58 @@ def check(name: str, record: Any) -> None:
         return
     assert path.is_file(), f"評価の回帰の基準がない: {path}"
     want = json.loads(path.read_text(encoding="utf-8"))
-    diff = _diff(want, got)
-    assert not diff, f"{name}: 評価の基準と違う所 {len(diff)} 件\n" + "\n".join(diff[:40])
+    near = tolerant()
+    diff = _diff(want, got, near=near)
+    how = "近さで比べて" if near else "ビット単位で比べて"
+    assert not diff, f"{name}: 評価の基準と{how}違う所 {len(diff)} 件\n" + "\n".join(diff[:40])
 
 
-def _diff(a, b, where: str = "") -> list[str]:
+def tolerant() -> bool:
+    """近さで比べるか（``PATHSSL_GOLDEN_TOLERANT=1`` があり，``PATHSSL_GOLDEN_STRICT=1`` がないとき）．"""
+    return os.environ.get(TOLERANT_ENV) == "1" and os.environ.get(STRICT_ENV) != "1"
+
+
+def _diff(a, b, where: str = "", near: bool = False) -> list[str]:
+    """違う所の一覧．``near`` が偽ならすべての葉をそのまま比べ，真なら ``_near`` の規則で比べる．"""
     if isinstance(a, dict) and isinstance(b, dict):
         out = []
+        tar = near and where.endswith(".tar")  # tar の要約（中のファイルの名前 → バイト列のハッシュ）
         for k in sorted(set(a) | set(b)):
             if k not in b:
                 out.append(f"{where}/{k}: 今の値にない")
             elif k not in a:
                 out.append(f"{where}/{k}: 基準にない")
+            elif near and (tar or k in HASH_KEYS) and isinstance(a[k], str) and isinstance(b[k], str):
+                continue  # ハッシュは近さを測れないので比べない（キーがあることは上で確かめた）
+            elif near and k == "float" and isinstance(a[k], str) and isinstance(b[k], str):
+                if not _near(a[k], b[k], _rtol(f"{where}/{k}")):
+                    out.append(f"{where}/{k}: {float.fromhex(a[k])!r} → {float.fromhex(b[k])!r}（{a[k]!r} → {b[k]!r}）")
             else:
-                out += _diff(a[k], b[k], f"{where}/{k}")
+                out += _diff(a[k], b[k], f"{where}/{k}", near)
         return out
     if isinstance(a, list) and isinstance(b, list) and len(a) == len(b):
         out = []
         for i, (x, y) in enumerate(zip(a, b)):
-            out += _diff(x, y, f"{where}[{i}]")
+            out += _diff(x, y, f"{where}[{i}]", near)
         return out
+    # 葉（整数，真偽，None，文字列）と，長さの違うリストは一致を求める
     return [] if a == b else [f"{where}: {a!r} → {b!r}"[:300]]
+
+
+def _rtol(where: str) -> float:
+    m = _WEAK_C.search(where)
+    try:
+        weak = m is not None and float(m.group(1)) > 1.0
+    except ValueError:
+        weak = False
+    return WEAK_C_RTOL if weak else FLOAT_RTOL
+
+
+def _near(a: str, b: str, rtol: float) -> bool:
+    """16 進の表現の浮動小数 2 つが近いか（NaN どうし，同じ符号の無限大どうしは同じとみなす）．"""
+    if a == b:
+        return True
+    x, y = float.fromhex(a), float.fromhex(b)
+    if math.isnan(x) or math.isnan(y) or math.isinf(x) or math.isinf(y):
+        return (math.isnan(x) and math.isnan(y)) or x == y
+    return abs(x - y) <= rtol * max(abs(x), abs(y)) + FLOAT_ATOL

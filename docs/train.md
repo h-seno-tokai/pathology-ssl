@@ -79,7 +79,7 @@ PATHSSL_GOLDEN_TOLERANT=1 python -m pytest -q                 # GPU は要らな
 PATHSSL_GOLDEN_TOLERANT=1 python -m pytest -q --run-network   # GDC・IDC・Zenodo に接続する試験も実行する
 ```
 
-`tests/golden/` の基準は PyTorch 2.14.0（CUDA 13.0 のビルド）で作った．版やビルドが違う環境で `PATHSSL_GOLDEN_TOLERANT=1` を与えないと，`test_family_matches_golden` はビット単位で比べられずに失敗する．
+`tests/golden/` の基準は PyTorch 2.14.0（CUDA 13.0 のビルド）で作った．版やビルドが違う環境で `PATHSSL_GOLDEN_TOLERANT=1` を与えないと，`test_family_matches_golden` はビット単位で比べられずに失敗する．`PATHSSL_GOLDEN_TOLERANT=1` のときは評価の回帰の基準（`tests/golden/eval/`）も近さで比べる（浮動小数は許容の中で比べ，表・配列・ファイルのハッシュは比べない）．
 
 - `tests/fixtures/tcga_mini/` の TCGA のタイルで，CAPI 型と DINOv2＋iBOT を CPU で数回更新し，保存，再開，評価の読み込みまで確かめる．
 - `tests/golden/` は学習の回帰の基準．同じ設定と乱数で数ステップ回した損失と重みの値を記録と比べる．

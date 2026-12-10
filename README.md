@@ -115,6 +115,8 @@ pathssl-train run --config configs/train/dino/base.yaml --config tests/fixtures/
     --set paths.data_root=tests/fixtures/tcga_mini --run-dir runs/smoke-dino --device cpu
 ```
 
+`PATHSSL_GOLDEN_TOLERANT=1` のときは，学習の回帰の基準に加えて評価の回帰の基準（`tests/golden/eval/`）も近さで比べる（浮動小数は許容の中で比べ，表・配列・ファイルのハッシュは比べない）．
+
 ## 文書
 
 - [docs/data.md](docs/data.md): 事前学習のデータの取得と作成
