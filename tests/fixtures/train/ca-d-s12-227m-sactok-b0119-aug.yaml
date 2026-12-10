@@ -1,0 +1,5 @@
+# 試験の入力の学習の設定の差分（ca-d-s12-227m-sactok-b0119.yaml に重ねる）．
+name: CA-D-S12-227M-SACT-b0.119-AUG
+ca:
+  indep_aug: {hed_sigma: 0.0, hed_scale: 0.15, jitter_p: 0.8, brightness: 0.1, contrast: 0.2, saturation: 0.2, hue: 0.02,
+    blur_p: 0.0, jpeg_p: 0.0}

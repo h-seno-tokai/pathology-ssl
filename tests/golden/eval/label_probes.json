@@ -1,0 +1,50 @@
+{
+ "label": {
+  "probe_label/a_case/r16": {
+   "float": "0x1.0000000000000p-2"
+  },
+  "probe_label/a_case/r32": {
+   "float": "0x1.aaaaaaaaaaaabp-2"
+  },
+  "probe_label/a_tile/r16": {
+   "float": "0x1.5555555555555p-3"
+  },
+  "probe_label/a_tile/r32": {
+   "float": "0x1.0000000000000p-4"
+  },
+  "probe_label_mean/a_case/r16": {
+   "float": "0x1.5555555555555p-3"
+  },
+  "probe_label_mean/a_case/r32": {
+   "float": "0x1.aaaaaaaaaaaabp-2"
+  },
+  "probe_label_mean/a_tile/r16": {
+   "float": "0x1.5555555555555p-5"
+  },
+  "probe_label_mean/a_tile/r32": {
+   "float": "0x1.8000000000000p-3"
+  }
+ },
+ "nuclei": {
+  "probe_nuclei/accuracy": {
+   "float": "0x1.0000000000000p+0"
+  },
+  "probe_nuclei/log10_c": {
+   "float": "0x0.0p+0"
+  },
+  "probe_nuclei/macro_f1": {
+   "float": "0x1.0000000000000p+0"
+  }
+ },
+ "segpath": {
+  "probe_extra/segpath_smooth/dice": {
+   "float": "0x1.f94fcca4d6ff3p-1"
+  },
+  "probe_extra/segpath_smooth/log10_c": {
+   "float": "-0x1.0000000000000p+0"
+  },
+  "probe_extra/segpath_smooth/val_dice": {
+   "float": "0x1.f8b6cf51236fap-1"
+  }
+ }
+}

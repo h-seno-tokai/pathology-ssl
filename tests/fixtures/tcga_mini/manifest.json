@@ -1,0 +1,95 @@
+{
+ "tiles": 64,
+ "slides": 8,
+ "tiles_by_magcode": {
+  "m025": 16,
+  "m050": 16,
+  "m100": 16,
+  "m200": 16
+ },
+ "slides_by_project": {
+  "TCGA-BRCA": 2,
+  "TCGA-COAD": 2,
+  "TCGA-KIRC": 2,
+  "TCGA-LUAD": 2
+ },
+ "tiles_by_project": {
+  "TCGA-BRCA": 16,
+  "TCGA-COAD": 16,
+  "TCGA-KIRC": 16,
+  "TCGA-LUAD": 16
+ },
+ "slide_barcodes": [
+  "TCGA-38-4631-01Z-00-DX1",
+  "TCGA-A2-A0EU-01Z-00-DX1",
+  "TCGA-AA-3560-01Z-00-DX1",
+  "TCGA-B0-5692-01Z-00-DX1",
+  "TCGA-CJ-4639-01Z-00-DX1",
+  "TCGA-CK-4951-01Z-00-DX1",
+  "TCGA-E2-A15L-01Z-00-DX1",
+  "TCGA-MP-A4SW-01Z-00-DX1"
+ ],
+ "selection": {
+  "projects": [
+   "TCGA-BRCA",
+   "TCGA-COAD",
+   "TCGA-KIRC",
+   "TCGA-LUAD"
+  ],
+  "slides_per_project": 2,
+  "tiles_per_slide": 2,
+  "max_tile_bytes": 65000,
+  "salt": "tcga-mini-v1"
+ },
+ "tcga_check": {
+  "tiles_checked": 64,
+  "slides_checked": 8
+ },
+ "gdc_check": {
+  "slides": 8,
+  "all_passed": true
+ },
+ "files": {
+  "slides.parquet": {
+   "bytes": 49640,
+   "md5": "58faa3e0358ab24e5238e2d18d083885"
+  },
+  "analysis/institution_map_v1.csv": {
+   "bytes": 350,
+   "md5": "3744f5185a58d7038693b2f51182588b"
+  },
+  "tiles/pretrain/m025/b000.parquet": {
+   "bytes": 12527,
+   "md5": "88160597503115026c7a7b236c0be083"
+  },
+  "shards/pretrain/m025/pretrain-m025-b000-0000.tar": {
+   "bytes": 757760,
+   "md5": "213cba88efa61f889db05e61d67012a1"
+  },
+  "tiles/pretrain/m050/b000.parquet": {
+   "bytes": 12555,
+   "md5": "f938c5eb60e4b20dd80efa0195c90130"
+  },
+  "shards/pretrain/m050/pretrain-m050-b000-0000.tar": {
+   "bytes": 737280,
+   "md5": "e793722a5250352001f2595a89e9022b"
+  },
+  "tiles/pretrain/m100/b000.parquet": {
+   "bytes": 12525,
+   "md5": "47588ac595bfc34eb53a0ec7a07410a7"
+  },
+  "shards/pretrain/m100/pretrain-m100-b000-0000.tar": {
+   "bytes": 819200,
+   "md5": "69b83d049c27f827af79eb8541319c4a"
+  },
+  "tiles/pretrain/m200/b000.parquet": {
+   "bytes": 12505,
+   "md5": "c941a41915098ff1001eb8c5fe17e066"
+  },
+  "shards/pretrain/m200/pretrain-m200-b000-0000.tar": {
+   "bytes": 901120,
+   "md5": "ce19e078858469b18bbfc889b11ead20"
+  }
+ },
+ "total_bytes": 3315462
+}

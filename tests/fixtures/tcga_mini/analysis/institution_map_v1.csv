@@ -1,0 +1,9 @@
+institution_raw,institution,broker_bank_or_group
+Harvard,Harvard,False
+Indivumed,Indivumed,True
+MD Anderson Cancer Center,MD Anderson,False
+Roswell Park,Roswell Park,False
+UNC,UNC,False
+University of Pittsburgh,University of Pittsburgh,False
+Walter Reed,Walter Reed,False
+Washington University - Mayo Clinic,Washington University - Mayo Clinic,False

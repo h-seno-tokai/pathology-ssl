@@ -1,0 +1,28 @@
+# CAPI 型（ca）の短い学習の基準．dense の ViT-S/14，50M サンプル，GPU 1 枚で 1 回の forward 256 枚（約 19.5 万回の更新）．
+# 書いていないキーは base.yaml（パッチ 14，RoPE は画素の座標・周波数 6〜6e-4，予測の割合 0.2，warmup 15%，温度 0.12・0.06，
+# 逆ブロック＋roll で 65% を隠す，ECT・反転・回転）のまま．
+#
+# base.yaml と違う所:
+# - バッチ 256．最適化の値は，CAPI の ViT-S の値（バッチ 16,384 で学習率 2e-3，teacher の係数 1 − 学習率，weight decay 0.1．
+#   ViT-S の値は公開リポジトリの issue #21 の著者の回答）を，バッチの比 κ = 1/64 で移す:
+#   学習率は平方根に比例（2e-3 → 2.5e-4），teacher の係数は κ 乗（(1 − 8 × 学習率)^(1/64)．warmup の後 0.99997），
+#   weight decay は窓の長さ（バッチ ÷（学習率 × weight decay））を保つ値（0.1 → 0.0125）
+# - プロトタイプ 16,384（公開コードと同じ）．Sinkhorn-Knopp はバッチの全トークン（256 位置 × 256 枚 = 65,536 個）を 1 組で均す
+#   （1 位置 256 トークンでは 16,384 個のプロトタイプに配れない）
+# - stochastic depth なし（データを約 2 周しかしない）
+name: CA-D-S12-50M-ROPE-B256
+
+model:
+  drop_path: 0.0
+
+ca:
+  n_clusters: 16384
+  sk_groups: 1
+
+optim:
+  batch_size: 256
+  total_samples: 50000000
+  lr: 2.5e-4
+  fixed_weight_decay: 0.0125
+  ema_lr_scale: 8.0
+  ema_lr_power: 0.015625

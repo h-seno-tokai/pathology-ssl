@@ -1,0 +1,178 @@
+{
+ "kaiko_vits16": {
+  "cls": {
+   "sha": "a81afe965e456294c2c2d96c",
+   "shape": [
+    2,
+    384
+   ],
+   "tensor": "torch.float32"
+  },
+  "patch": {
+   "sha": "5b5068cc6bad5178df1df07f",
+   "shape": [
+    2,
+    196,
+    384
+   ],
+   "tensor": "torch.float32"
+  },
+  "reg": {
+   "sha": "e3b0c44298fc1c149afbf4c8",
+   "shape": [
+    2,
+    0,
+    384
+   ],
+   "tensor": "torch.float32"
+  }
+ },
+ "uni2h": {
+  "cls": {
+   "sha": "2eef7e4d9e299da2c88d2e17",
+   "shape": [
+    2,
+    192
+   ],
+   "tensor": "torch.float32"
+  },
+  "patch": {
+   "sha": "4eac529228ad03273c983da6",
+   "shape": [
+    2,
+    196,
+    192
+   ],
+   "tensor": "torch.float32"
+  },
+  "reg": {
+   "sha": "785720445462b064e26b8179",
+   "shape": [
+    2,
+    4,
+    192
+   ],
+   "tensor": "torch.float32"
+  }
+ },
+ "virchow2": {
+  "cls": {
+   "sha": "2eef7e4d9e299da2c88d2e17",
+   "shape": [
+    2,
+    192
+   ],
+   "tensor": "torch.float32"
+  },
+  "patch": {
+   "sha": "4eac529228ad03273c983da6",
+   "shape": [
+    2,
+    196,
+    192
+   ],
+   "tensor": "torch.float32"
+  },
+  "reg": {
+   "sha": "785720445462b064e26b8179",
+   "shape": [
+    2,
+    4,
+    192
+   ],
+   "tensor": "torch.float32"
+  }
+ },
+ "vit_recurrent": [
+  {
+   "cls": {
+    "sha": "2c56f94a0c60ecee4961224e",
+    "shape": [
+     2,
+     64
+    ],
+    "tensor": "torch.float32"
+   },
+   "cls_token": {
+    "sha": "2c56f94a0c60ecee4961224e",
+    "shape": [
+     2,
+     64
+    ],
+    "tensor": "torch.float32"
+   },
+   "patch": {
+    "sha": "7b40a7ff074e61d0e8305b46",
+    "shape": [
+     2,
+     196,
+     64
+    ],
+    "tensor": "torch.float32"
+   },
+   "prefix": {
+    "sha": "15fdfc3b392ce50b84807640",
+    "shape": [
+     2,
+     5,
+     64
+    ],
+    "tensor": "torch.float32"
+   },
+   "reg": {
+    "sha": "5bad86564ef68d862b00cba6",
+    "shape": [
+     2,
+     4,
+     64
+    ],
+    "tensor": "torch.float32"
+   }
+  },
+  {
+   "cls": {
+    "sha": "33d5c16a2e240c6533dc0fe6",
+    "shape": [
+     2,
+     64
+    ],
+    "tensor": "torch.float32"
+   },
+   "cls_token": {
+    "sha": "33d5c16a2e240c6533dc0fe6",
+    "shape": [
+     2,
+     64
+    ],
+    "tensor": "torch.float32"
+   },
+   "patch": {
+    "sha": "8096580f18e99ce6e85c66a4",
+    "shape": [
+     2,
+     196,
+     64
+    ],
+    "tensor": "torch.float32"
+   },
+   "prefix": {
+    "sha": "99c9aa1f56214605be715a7f",
+    "shape": [
+     2,
+     5,
+     64
+    ],
+    "tensor": "torch.float32"
+   },
+   "reg": {
+    "sha": "7e84cd276f209ebeea3c6cdb",
+    "shape": [
+     2,
+     4,
+     64
+    ],
+    "tensor": "torch.float32"
+   }
+  }
+ ]
+}

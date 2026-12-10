@@ -1,0 +1,52 @@
+# CAPI 型の大きさを変える学習の 1 本: ViT-L/14（preset DL: 幅 1,024，24 ブロック，ヘッド 16，dense．predictor 1,024・12 ブロック・ヘッド 16）．
+# 写し元は configs/train/sweep/ca-d-s12-50m-k1024-t0.03-r1.5-b4-m50.yaml（温度 0.03/0.045，4×4 の塊を無作為＋roll で 50%，K 1024，sk_groups 1，予測 20%）．
+# 変えたのは大きさ，バッチ，サンプル数（DINOv2 と 1 サンプルあたりの FLOPs をそろえた数），最適化の値，保存と評価の間隔だけ．
+# base.yaml に重ねて使う（pathssl-train run --config configs/train/base.yaml --config configs/train/scale/ca-d-l24-3250m.yaml）．
+# H100 6 枚，1 枚 320 × 蓄積 4．κ = 0.46875（7,680/16,384），基準は 学習率 1e-3・係数 0.999（CAPI の ViT-L）．
+# 学習率 = 基準 × √κ，weight decay = 0.1 × √κ，teacher の係数 (1 − ema_lr_scale × 学習率)^ema_lr_power で ema_lr_scale = 1/√κ，ema_lr_power = κ（最大の学習率で 基準^κ）．
+# 保存: 再開用の full を約 30 分以内ごと，途中の teacher は DINOv2 の点と FLOPs がそろう間隔．
+# 書いていないキーは base.yaml のまま．
+name: CA-D-L24-3250M
+model:
+  preset: DL
+  drop_path: 0.2              # encoder と predictor（CAPI の ViT-L）
+mask:
+  kind: random_squares
+  mask_ratio: 0.5
+  block_size: 4
+  roll: true
+query:
+  select: first
+  count: int
+  ratio: 0.2
+  base: total
+ca:
+  pred_dim: 1024
+  pred_depth: 12
+  pred_heads: 16
+  n_clusters: 1024
+  sk_groups: 1
+  temp_teacher: 0.03
+  temp_student: 0.045
+  fix_centroid_norm: true
+  fix_head_g: true
+  centroid_wd_scale: 0.0
+  centroid_lr_scale: 0.015625  # 0.5/√1024
+optim:
+  batch_size: 7680
+  accum_steps: 4
+  total_samples: 3250000000
+  lr: 6.846532e-4
+  fixed_weight_decay: 0.0684653
+  ema_lr_scale: 1.460593
+  ema_lr_power: 0.46875
+log:
+  probe_every: 32500000
+  probe_extra_every: 130000000
+  ckpt_every: 6500000
+  keep_full: 2
+  teacher_every: 32500000
+  keep_full_every: null
+  offload: false
+probe_extra:
+  mmap: true

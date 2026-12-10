@@ -1,0 +1,8 @@
+# 試験の入力の学習の設定（configs/train/base.yaml を重ねず，型の既定値に重ねる）．
+version: 2
+name: M12
+log: {sched_record: all}
+probe_extra: {label_mag: 40x}
+ssl: {method: dino}
+model: {preset: M12, pos: learned, rope_max_freq: null, rope_min_freq: null, rope_register_coords: null, rope_scale_reg_to_visible: null}
+mask: {kind: ibot}

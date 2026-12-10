@@ -1,0 +1,57 @@
+{
+ "feats.npy": {
+  "bytes": "4ca835d7befc9b22328f74fb"
+ },
+ "meta.npz": {
+  "geo": {
+   "array": "float32",
+   "sha": "c5f9f222af2a2e6baeecfb4f",
+   "shape": [
+    360,
+    3
+   ]
+  },
+  "grid": {
+   "array": "int64",
+   "sha": "18d8d609947c6b82b9607704",
+   "shape": [
+    1
+   ]
+  },
+  "kind": {
+   "array": "int8",
+   "sha": "5b0e2cbfdedcb2a84d2a8cf3",
+   "shape": [
+    360
+   ]
+  },
+  "n_prefix": {
+   "array": "int64",
+   "sha": "f13ee6ed54ea2aae9fc49a9f",
+   "shape": [
+    1
+   ]
+  },
+  "nucleus": {
+   "array": "int64",
+   "sha": "7aa72305e1af116894ce6934",
+   "shape": [
+    48
+   ]
+  },
+  "sample_off": {
+   "array": "int64",
+   "sha": "8db93377f8281657aaeb5e29",
+   "shape": [
+    49
+   ]
+  },
+  "view": {
+   "array": "int64",
+   "sha": "395534daf4f53fedf92cb432",
+   "shape": [
+    48
+   ]
+  }
+ }
+}

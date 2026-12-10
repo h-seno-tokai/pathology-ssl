@@ -1,0 +1,43 @@
+# =============================================================================
+# pathology-ssl の conda 環境
+#   作成: PYTHONNOUSERSITE=1 conda env create -f environments/environment.yml
+#   開発: 続けて pip install -e ".[dev]"
+#   PyTorch は PyPI の既定ビルド（CUDA 13.0）を使う．NVIDIA ドライバ 580 以上が必要
+#   pip で入れるパッケージは動作を確認した版に固定する（間接依存は作成時に解決される）
+# =============================================================================
+name: pathssl
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+    # --- PyTorch（CUDA 13.0 ビルド）---
+    - torch==2.14.0
+    - torchvision==0.29.0
+    - numpy==2.5.3
+    - pillow==12.3.0
+
+    # --- データ ---
+    - openslide-python==1.4.6
+    - openslide-bin==4.0.1.2
+    - webdataset==1.0.2
+    - pyarrow==25.0.1
+    - pandas==3.0.6
+    - pyyaml==6.0.3
+    - idc-index-data==24.2.2
+
+    # --- 評価 ---
+    - timm==1.0.30
+    - huggingface-hub==1.33.0
+    - scikit-learn==1.9.1
+
+    # --- 学習の記録 ---
+    - tensorboard==2.21.0
+
+    # --- 開発 ---
+    - pytest==9.1.1
+
+# ユーザーサイト（~/.local）のパッケージが環境内のものより優先されないようにする
+variables:
+  PYTHONNOUSERSITE: "1"

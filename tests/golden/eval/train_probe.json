@@ -1,0 +1,497 @@
+{
+ "dense": {
+  "images": {},
+  "result": {
+   "probe/inst_given_project/10x": {
+    "float": "nan"
+   },
+   "probe/inst_given_project/20x": {
+    "float": "nan"
+   },
+   "probe/inst_given_project/40x": {
+    "float": "nan"
+   },
+   "probe/inst_given_project/5x": {
+    "float": "nan"
+   },
+   "probe/knn_project/10x": {
+    "float": "0x0.0p+0"
+   },
+   "probe/knn_project/20x": {
+    "float": "0x0.0p+0"
+   },
+   "probe/knn_project/40x": {
+    "float": "0x0.0p+0"
+   },
+   "probe/knn_project/5x": {
+    "float": "0x0.0p+0"
+   },
+   "probe/project_given_inst/10x": {
+    "float": "nan"
+   },
+   "probe/project_given_inst/20x": {
+    "float": "nan"
+   },
+   "probe/project_given_inst/40x": {
+    "float": "nan"
+   },
+   "probe/project_given_inst/5x": {
+    "float": "nan"
+   },
+   "probe_mean/inst_given_project/10x": {
+    "float": "nan"
+   },
+   "probe_mean/inst_given_project/20x": {
+    "float": "nan"
+   },
+   "probe_mean/inst_given_project/40x": {
+    "float": "nan"
+   },
+   "probe_mean/inst_given_project/5x": {
+    "float": "nan"
+   },
+   "probe_mean/knn_project/10x": {
+    "float": "0x0.0p+0"
+   },
+   "probe_mean/knn_project/20x": {
+    "float": "0x0.0p+0"
+   },
+   "probe_mean/knn_project/40x": {
+    "float": "0x0.0p+0"
+   },
+   "probe_mean/knn_project/5x": {
+    "float": "0x0.0p+0"
+   }
+  },
+  "scalars": {
+   "probe/inst_given_project/10x": {
+    "float": "nan"
+   },
+   "probe/inst_given_project/20x": {
+    "float": "nan"
+   },
+   "probe/inst_given_project/40x": {
+    "float": "nan"
+   },
+   "probe/inst_given_project/5x": {
+    "float": "nan"
+   },
+   "probe/knn_project/10x": {
+    "float": "0x0.0p+0"
+   },
+   "probe/knn_project/20x": {
+    "float": "0x0.0p+0"
+   },
+   "probe/knn_project/40x": {
+    "float": "0x0.0p+0"
+   },
+   "probe/knn_project/5x": {
+    "float": "0x0.0p+0"
+   },
+   "probe/project_given_inst/10x": {
+    "float": "nan"
+   },
+   "probe/project_given_inst/20x": {
+    "float": "nan"
+   },
+   "probe/project_given_inst/40x": {
+    "float": "nan"
+   },
+   "probe/project_given_inst/5x": {
+    "float": "nan"
+   },
+   "probe_mean/inst_given_project/10x": {
+    "float": "nan"
+   },
+   "probe_mean/inst_given_project/20x": {
+    "float": "nan"
+   },
+   "probe_mean/inst_given_project/40x": {
+    "float": "nan"
+   },
+   "probe_mean/inst_given_project/5x": {
+    "float": "nan"
+   },
+   "probe_mean/knn_project/10x": {
+    "float": "0x0.0p+0"
+   },
+   "probe_mean/knn_project/20x": {
+    "float": "0x0.0p+0"
+   },
+   "probe_mean/knn_project/40x": {
+    "float": "0x0.0p+0"
+   },
+   "probe_mean/knn_project/5x": {
+    "float": "0x0.0p+0"
+   }
+  }
+ },
+ "moe": {
+  "images": {
+   "probe_map/b01": {
+    "sha": "5ea5e96de18acad70eb22743",
+    "shape": [
+     64,
+     256,
+     3
+    ],
+    "tensor": "torch.uint8"
+   },
+   "probe_map/b02": {
+    "sha": "3eb07823dd3a99d8bb0668ea",
+    "shape": [
+     64,
+     256,
+     3
+    ],
+    "tensor": "torch.uint8"
+   }
+  },
+  "result": {
+   "probe/inst_given_project/10x": {
+    "float": "nan"
+   },
+   "probe/inst_given_project/20x": {
+    "float": "nan"
+   },
+   "probe/inst_given_project/40x": {
+    "float": "nan"
+   },
+   "probe/inst_given_project/5x": {
+    "float": "nan"
+   },
+   "probe/knn_project/10x": {
+    "float": "0x0.0p+0"
+   },
+   "probe/knn_project/20x": {
+    "float": "0x0.0p+0"
+   },
+   "probe/knn_project/40x": {
+    "float": "0x0.0p+0"
+   },
+   "probe/knn_project/5x": {
+    "float": "0x0.0p+0"
+   },
+   "probe/project_given_inst/10x": {
+    "float": "nan"
+   },
+   "probe/project_given_inst/20x": {
+    "float": "nan"
+   },
+   "probe/project_given_inst/40x": {
+    "float": "nan"
+   },
+   "probe/project_given_inst/5x": {
+    "float": "nan"
+   },
+   "probe_mean/inst_given_project/10x": {
+    "float": "nan"
+   },
+   "probe_mean/inst_given_project/20x": {
+    "float": "nan"
+   },
+   "probe_mean/inst_given_project/40x": {
+    "float": "nan"
+   },
+   "probe_mean/inst_given_project/5x": {
+    "float": "nan"
+   },
+   "probe_mean/knn_project/10x": {
+    "float": "0x0.0p+0"
+   },
+   "probe_mean/knn_project/20x": {
+    "float": "0x0.0p+0"
+   },
+   "probe_mean/knn_project/40x": {
+    "float": "0x0.0p+0"
+   },
+   "probe_mean/knn_project/5x": {
+    "float": "0x0.0p+0"
+   },
+   "probe_route/inst_given_project/b01": {
+    "float": "0x1.facb9c5d2b714p-7"
+   },
+   "probe_route/inst_given_project/b02": {
+    "float": "0x1.1318a9b2274ddp-6"
+   },
+   "probe_route/institution/b01": {
+    "float": "0x1.7f59250f886b0p-7"
+   },
+   "probe_route/institution/b02": {
+    "float": "0x1.44057816f0e30p-8"
+   },
+   "probe_route/mag/b01": {
+    "float": "0x1.a6ed09340721dp-7"
+   },
+   "probe_route/mag/b02": {
+    "float": "0x1.8d9abc940be05p-7"
+   },
+   "probe_route/organ/b01": {
+    "float": "0x1.c8dd0da52c46cp-8"
+   },
+   "probe_route/organ/b02": {
+    "float": "0x1.2f6897e123c4ap-8"
+   },
+   "probe_route/project/b01": {
+    "float": "0x1.5cdaa7c4d233dp-7"
+   },
+   "probe_route/project/b02": {
+    "float": "0x1.95b91d60372c3p-7"
+   },
+   "probe_route/project_given_inst/b01": {
+    "float": "0x1.52c708546e950p-7"
+   },
+   "probe_route/project_given_inst/b02": {
+    "float": "0x1.26fe0a881ef0fp-6"
+   }
+  },
+  "scalars": {
+   "probe/inst_given_project/10x": {
+    "float": "nan"
+   },
+   "probe/inst_given_project/20x": {
+    "float": "nan"
+   },
+   "probe/inst_given_project/40x": {
+    "float": "nan"
+   },
+   "probe/inst_given_project/5x": {
+    "float": "nan"
+   },
+   "probe/knn_project/10x": {
+    "float": "0x0.0p+0"
+   },
+   "probe/knn_project/20x": {
+    "float": "0x0.0p+0"
+   },
+   "probe/knn_project/40x": {
+    "float": "0x0.0p+0"
+   },
+   "probe/knn_project/5x": {
+    "float": "0x0.0p+0"
+   },
+   "probe/project_given_inst/10x": {
+    "float": "nan"
+   },
+   "probe/project_given_inst/20x": {
+    "float": "nan"
+   },
+   "probe/project_given_inst/40x": {
+    "float": "nan"
+   },
+   "probe/project_given_inst/5x": {
+    "float": "nan"
+   },
+   "probe_mean/inst_given_project/10x": {
+    "float": "nan"
+   },
+   "probe_mean/inst_given_project/20x": {
+    "float": "nan"
+   },
+   "probe_mean/inst_given_project/40x": {
+    "float": "nan"
+   },
+   "probe_mean/inst_given_project/5x": {
+    "float": "nan"
+   },
+   "probe_mean/knn_project/10x": {
+    "float": "0x0.0p+0"
+   },
+   "probe_mean/knn_project/20x": {
+    "float": "0x0.0p+0"
+   },
+   "probe_mean/knn_project/40x": {
+    "float": "0x0.0p+0"
+   },
+   "probe_mean/knn_project/5x": {
+    "float": "0x0.0p+0"
+   },
+   "probe_route/inst_given_project/b01": {
+    "float": "0x1.facb9c5d2b714p-7"
+   },
+   "probe_route/inst_given_project/b02": {
+    "float": "0x1.1318a9b2274ddp-6"
+   },
+   "probe_route/institution/b01": {
+    "float": "0x1.7f59250f886b0p-7"
+   },
+   "probe_route/institution/b02": {
+    "float": "0x1.44057816f0e30p-8"
+   },
+   "probe_route/mag/b01": {
+    "float": "0x1.a6ed09340721dp-7"
+   },
+   "probe_route/mag/b02": {
+    "float": "0x1.8d9abc940be05p-7"
+   },
+   "probe_route/organ/b01": {
+    "float": "0x1.c8dd0da52c46cp-8"
+   },
+   "probe_route/organ/b02": {
+    "float": "0x1.2f6897e123c4ap-8"
+   },
+   "probe_route/project/b01": {
+    "float": "0x1.5cdaa7c4d233dp-7"
+   },
+   "probe_route/project/b02": {
+    "float": "0x1.95b91d60372c3p-7"
+   },
+   "probe_route/project_given_inst/b01": {
+    "float": "0x1.52c708546e950p-7"
+   },
+   "probe_route/project_given_inst/b02": {
+    "float": "0x1.26fe0a881ef0fp-6"
+   }
+  }
+ },
+ "recurrent": {
+  "result": {
+   "probe/inst_given_project/10x": {
+    "float": "nan"
+   },
+   "probe/inst_given_project/20x": {
+    "float": "nan"
+   },
+   "probe/inst_given_project/40x": {
+    "float": "nan"
+   },
+   "probe/inst_given_project/5x": {
+    "float": "nan"
+   },
+   "probe/knn_project/10x": {
+    "float": "0x0.0p+0"
+   },
+   "probe/knn_project/20x": {
+    "float": "0x0.0p+0"
+   },
+   "probe/knn_project/40x": {
+    "float": "0x0.0p+0"
+   },
+   "probe/knn_project/5x": {
+    "float": "0x0.0p+0"
+   },
+   "probe/project_given_inst/10x": {
+    "float": "nan"
+   },
+   "probe/project_given_inst/20x": {
+    "float": "nan"
+   },
+   "probe/project_given_inst/40x": {
+    "float": "nan"
+   },
+   "probe/project_given_inst/5x": {
+    "float": "nan"
+   },
+   "probe_iters/knn_project/r1": {
+    "float": "0x0.0p+0"
+   },
+   "probe_iters/knn_project/r2": {
+    "float": "0x0.0p+0"
+   },
+   "probe_iters/state_consistency/r1": {
+    "float": "0x1.31df960000000p-5"
+   },
+   "probe_iters/state_consistency/r2": {
+    "float": "0x1.abc1500000000p-5"
+   },
+   "probe_mean/inst_given_project/10x": {
+    "float": "nan"
+   },
+   "probe_mean/inst_given_project/20x": {
+    "float": "nan"
+   },
+   "probe_mean/inst_given_project/40x": {
+    "float": "nan"
+   },
+   "probe_mean/inst_given_project/5x": {
+    "float": "nan"
+   },
+   "probe_mean/knn_project/10x": {
+    "float": "0x0.0p+0"
+   },
+   "probe_mean/knn_project/20x": {
+    "float": "0x0.0p+0"
+   },
+   "probe_mean/knn_project/40x": {
+    "float": "0x0.0p+0"
+   },
+   "probe_mean/knn_project/5x": {
+    "float": "0x0.0p+0"
+   }
+  },
+  "scalars": {
+   "probe/inst_given_project/10x": {
+    "float": "nan"
+   },
+   "probe/inst_given_project/20x": {
+    "float": "nan"
+   },
+   "probe/inst_given_project/40x": {
+    "float": "nan"
+   },
+   "probe/inst_given_project/5x": {
+    "float": "nan"
+   },
+   "probe/knn_project/10x": {
+    "float": "0x0.0p+0"
+   },
+   "probe/knn_project/20x": {
+    "float": "0x0.0p+0"
+   },
+   "probe/knn_project/40x": {
+    "float": "0x0.0p+0"
+   },
+   "probe/knn_project/5x": {
+    "float": "0x0.0p+0"
+   },
+   "probe/project_given_inst/10x": {
+    "float": "nan"
+   },
+   "probe/project_given_inst/20x": {
+    "float": "nan"
+   },
+   "probe/project_given_inst/40x": {
+    "float": "nan"
+   },
+   "probe/project_given_inst/5x": {
+    "float": "nan"
+   },
+   "probe_iters/knn_project/r1": {
+    "float": "0x0.0p+0"
+   },
+   "probe_iters/knn_project/r2": {
+    "float": "0x0.0p+0"
+   },
+   "probe_iters/state_consistency/r1": {
+    "float": "0x1.31df960000000p-5"
+   },
+   "probe_iters/state_consistency/r2": {
+    "float": "0x1.abc1500000000p-5"
+   },
+   "probe_mean/inst_given_project/10x": {
+    "float": "nan"
+   },
+   "probe_mean/inst_given_project/20x": {
+    "float": "nan"
+   },
+   "probe_mean/inst_given_project/40x": {
+    "float": "nan"
+   },
+   "probe_mean/inst_given_project/5x": {
+    "float": "nan"
+   },
+   "probe_mean/knn_project/10x": {
+    "float": "0x0.0p+0"
+   },
+   "probe_mean/knn_project/20x": {
+    "float": "0x0.0p+0"
+   },
+   "probe_mean/knn_project/40x": {
+    "float": "0x0.0p+0"
+   },
+   "probe_mean/knn_project/5x": {
+    "float": "0x0.0p+0"
+   }
+  }
+ }
+}

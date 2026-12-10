@@ -1,0 +1,53 @@
+# DINO と iBOT の比べやすくした学習（configs/train/dino/*.yaml）の土台．DINO と iBOT の ViT-S/16，50M サンプルの学習の設定
+# （probe_extra と config_files を除き，name を null にし，paths は予約の一覧だけにしたもの）．
+# configs/train/base.yaml（CAPI 型）には重ねない（このディレクトリのファイルを先頭に与えると，この base.yaml が土台になる）．
+version: 2
+name: null
+seed: 0
+optim:
+  schedule: default
+  ema_warmup_start: 1.0
+  batch_size: 256
+  total_samples: 50000000
+  lr: 0.0005
+  lr_scaling_base: 256
+  min_lr: 1.0e-06
+  warmup: 0.1
+  weight_decay: [0.04, 0.4]
+  ema: [0.996, 1.0]
+  betas: [0.9, 0.999]
+  eps: 1.0e-08
+  clip_grad: 3.0
+  warmup_start: 0.0
+  router_weight_decay: null
+  fixed_weight_decay: null
+  freeze_last_layer: 0.01
+  compile: true
+  grad_checkpointing: 0
+data:
+  mag_probs: [0.2, 0.4, 0.2, 0.2]
+  workers: 8
+  prefetch: 2
+augment: {}
+log: {sched_record: all, scalar_every: 10, window: 100, probe_every: 250000, probe_iters_every: 1000000,
+  ckpt_every: 1000000, keep_full: 2}
+ssl:
+  method: dino
+  out_dim: 16384
+  head_hidden: 2048
+  head_bottleneck: 384
+  student_temp: 0.1
+  teacher_temp: [0.04, 0.07]
+  teacher_temp_warmup: 0.3
+  center_momentum: 0.9
+  ibot_weight: 1.0
+  kde_weight: 0.05
+  kde_kappa: 5.0
+model: {preset: D12}
+mask: {kind: ibot}
+query: null
+reg:
+  moe_aux: {weight: 0.01}
+  vicreg: {var_weight: 0.025, cov_weight: 0.001}
+paths:
+  reserved: configs/data/reserved_patients.csv   # 事前学習から除く患者．相対のパスはリポジトリの根から．null なら除かない

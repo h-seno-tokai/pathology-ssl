@@ -1,0 +1,446 @@
+{
+ "holdout.pt": {
+  "iters": [
+   null
+  ],
+  "mean": {
+   "m025": {
+    "None": [
+     {
+      "sha": "1e83ba7ac11bfe9bab5c9667",
+      "shape": [
+       3,
+       64
+      ],
+      "tensor": "torch.float32"
+     },
+     {
+      "sha": "93eea79f81409fbdbddfbd82",
+      "shape": [
+       3
+      ],
+      "tensor": "torch.float32"
+     }
+    ]
+   },
+   "m050": {
+    "None": [
+     {
+      "sha": "d17177fac05fb91c4a31a543",
+      "shape": [
+       3,
+       64
+      ],
+      "tensor": "torch.float32"
+     },
+     {
+      "sha": "13e3d230f26b385e9eca44b5",
+      "shape": [
+       3
+      ],
+      "tensor": "torch.float32"
+     }
+    ]
+   },
+   "m100": {
+    "None": [
+     {
+      "sha": "490a912feaa22540330fef82",
+      "shape": [
+       3,
+       64
+      ],
+      "tensor": "torch.float32"
+     },
+     {
+      "sha": "34ad7832b0ba405cfbc92ba2",
+      "shape": [
+       3
+      ],
+      "tensor": "torch.float32"
+     }
+    ]
+   },
+   "m200": {
+    "None": [
+     {
+      "sha": "d7ec9339095062678b5fcc3d",
+      "shape": [
+       3,
+       64
+      ],
+      "tensor": "torch.float32"
+     },
+     {
+      "sha": "8862443f37967b67cd2e3488",
+      "shape": [
+       3
+      ],
+      "tensor": "torch.float32"
+     }
+    ]
+   }
+  },
+  "mean_patch": {
+   "m025": {
+    "None": [
+     {
+      "sha": "8cfdfe55f17ec5f3c170fd09",
+      "shape": [
+       3,
+       64
+      ],
+      "tensor": "torch.float32"
+     },
+     {
+      "sha": "93eea79f81409fbdbddfbd82",
+      "shape": [
+       3
+      ],
+      "tensor": "torch.float32"
+     }
+    ]
+   },
+   "m050": {
+    "None": [
+     {
+      "sha": "b6203aa90226cb193b600ca3",
+      "shape": [
+       3,
+       64
+      ],
+      "tensor": "torch.float32"
+     },
+     {
+      "sha": "13e3d230f26b385e9eca44b5",
+      "shape": [
+       3
+      ],
+      "tensor": "torch.float32"
+     }
+    ]
+   },
+   "m100": {
+    "None": [
+     {
+      "sha": "a228ee2cfa919bdd394f1986",
+      "shape": [
+       3,
+       64
+      ],
+      "tensor": "torch.float32"
+     },
+     {
+      "sha": "34ad7832b0ba405cfbc92ba2",
+      "shape": [
+       3
+      ],
+      "tensor": "torch.float32"
+     }
+    ]
+   },
+   "m200": {
+    "None": [
+     {
+      "sha": "ef467a9621b87d96978c56e4",
+      "shape": [
+       3,
+       64
+      ],
+      "tensor": "torch.float32"
+     },
+     {
+      "sha": "8862443f37967b67cd2e3488",
+      "shape": [
+       3
+      ],
+      "tensor": "torch.float32"
+     }
+    ]
+   }
+  },
+  "readout": "cls",
+  "routes": {
+   "m025": {
+    "(1, 0)": {
+     "array": "int64",
+     "sha": "1c773da05736ddf9ff70a572",
+     "shape": [
+      3,
+      16
+     ]
+    }
+   },
+   "m050": {
+    "(1, 0)": {
+     "array": "int64",
+     "sha": "bab1c73c166e2add32e2c4f0",
+     "shape": [
+      3,
+      16
+     ]
+    }
+   },
+   "m100": {
+    "(1, 0)": {
+     "array": "int64",
+     "sha": "42cf3c05416a6593c9748a10",
+     "shape": [
+      3,
+      16
+     ]
+    }
+   },
+   "m200": {
+    "(1, 0)": {
+     "array": "int64",
+     "sha": "6e257f212be52e121963165d",
+     "shape": [
+      3,
+      16
+     ]
+    }
+   }
+  },
+  "set": "holdout",
+  "slides": {
+   "array": "int64",
+   "sha": "ab25350e3e65efebe2458446",
+   "shape": [
+    3
+   ]
+  },
+  "tiles": {
+   "m025": {
+    "feat": {
+     "None": {
+      "sha": "3901d8b796ff60bef8998fd9",
+      "shape": [
+       16,
+       64
+      ],
+      "tensor": "torch.float16"
+     }
+    },
+    "feat_patch": {
+     "None": {
+      "sha": "5614ba53c72afc02f153f4ff",
+      "shape": [
+       16,
+       64
+      ],
+      "tensor": "torch.float16"
+     }
+    },
+    "row": {
+     "array": "int64",
+     "sha": "cfd129a7dffd53072a993b4d",
+     "shape": [
+      16
+     ]
+    },
+    "slide": {
+     "array": "int64",
+     "sha": "617e68376fdabdad143eeb7e",
+     "shape": [
+      16
+     ]
+    }
+   },
+   "m050": {
+    "feat": {
+     "None": {
+      "sha": "8224bf6a42ec6e16ad31543a",
+      "shape": [
+       24,
+       64
+      ],
+      "tensor": "torch.float16"
+     }
+    },
+    "feat_patch": {
+     "None": {
+      "sha": "8fc7b7a2b3187bb73d34018b",
+      "shape": [
+       24,
+       64
+      ],
+      "tensor": "torch.float16"
+     }
+    },
+    "row": {
+     "array": "int64",
+     "sha": "6587831af03a06dd2d3876de",
+     "shape": [
+      24
+     ]
+    },
+    "slide": {
+     "array": "int64",
+     "sha": "a0dfe26ddcbb8e1b22cc4e76",
+     "shape": [
+      24
+     ]
+    }
+   },
+   "m100": {
+    "feat": {
+     "None": {
+      "sha": "1550a16f9525c6819ad70f94",
+      "shape": [
+       9,
+       64
+      ],
+      "tensor": "torch.float16"
+     }
+    },
+    "feat_patch": {
+     "None": {
+      "sha": "a77a95653afe5718b1397399",
+      "shape": [
+       9,
+       64
+      ],
+      "tensor": "torch.float16"
+     }
+    },
+    "row": {
+     "array": "int64",
+     "sha": "419ce84f0e9d892643ed1279",
+     "shape": [
+      9
+     ]
+    },
+    "slide": {
+     "array": "int64",
+     "sha": "5d2dde01bcb4e806b78169e8",
+     "shape": [
+      9
+     ]
+    }
+   },
+   "m200": {
+    "feat": {
+     "None": {
+      "sha": "ec511cfec2faa4d08d51b9d8",
+      "shape": [
+       9,
+       64
+      ],
+      "tensor": "torch.float16"
+     }
+    },
+    "feat_patch": {
+     "None": {
+      "sha": "9cff11798b7843d634bdde71",
+      "shape": [
+       9,
+       64
+      ],
+      "tensor": "torch.float16"
+     }
+    },
+    "row": {
+     "array": "int64",
+     "sha": "419ce84f0e9d892643ed1279",
+     "shape": [
+      9
+     ]
+    },
+    "slide": {
+     "array": "int64",
+     "sha": "4604000c477bc1e8bc497f5e",
+     "shape": [
+      9
+     ]
+    }
+   }
+  }
+ },
+ "report.csv": {
+  "text": "cab5aa233660bcb6ed9b2cca"
+ },
+ "report.json": [
+  {
+   "iters": null,
+   "mag": "m025",
+   "metric": "effective_rank",
+   "value": {
+    "float": "0x1.001aec0000000p+0"
+   }
+  },
+  {
+   "iters": null,
+   "mag": "m025",
+   "metric": "knn_project",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "iters": null,
+   "mag": "m050",
+   "metric": "effective_rank",
+   "value": {
+    "float": "0x1.001dc60000000p+0"
+   }
+  },
+  {
+   "iters": null,
+   "mag": "m050",
+   "metric": "knn_project",
+   "value": {
+    "float": "0x1.0000000000000p-1"
+   }
+  },
+  {
+   "iters": null,
+   "mag": "m100",
+   "metric": "effective_rank",
+   "value": {
+    "float": "0x1.001b060000000p+0"
+   }
+  },
+  {
+   "iters": null,
+   "mag": "m100",
+   "metric": "knn_project",
+   "value": {
+    "float": "0x1.0000000000000p-1"
+   }
+  },
+  {
+   "iters": null,
+   "mag": "m200",
+   "metric": "effective_rank",
+   "value": {
+    "float": "0x1.000ec80000000p+0"
+   }
+  },
+  {
+   "iters": null,
+   "mag": "m200",
+   "metric": "knn_project",
+   "value": {
+    "float": "0x1.0000000000000p-1"
+   }
+  },
+  {
+   "adj": {
+    "float": "0x1.cc36e68841594p-3"
+   },
+   "block": 1,
+   "iteration": 0,
+   "metric": "mag_given_slide",
+   "p": {
+    "float": "0x1.5555555555555p-3"
+   },
+   "q": {
+    "float": "0x1.5555555555555p-3"
+   },
+   "value": {
+    "float": "0x1.07e894054a35fp-1"
+   }
+  }
+ ]
+}

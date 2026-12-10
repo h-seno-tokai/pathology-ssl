@@ -1,0 +1,37 @@
+# CAPI 型の隠し方の探索の 1 本．逆ブロック＋roll（CAPI の公開コード）で 35% を隠す，teacher の温度 0.03，student の温度 0.045．
+# base.yaml に重ねて使う（pathssl-train run --config configs/train/base.yaml --config configs/train/sweep/ca-d-s12-50m-k1024-t0.03-s0.045-iv-m35.yaml）．
+# 書いていないキーは base.yaml のまま．
+name: CA-D-S12-50M-K1024-T0.03-S0.045-IV-M35
+model:
+  drop_path: 0.0
+mask:
+  kind: inverse_capi
+  mask_ratio: 0.35
+  roll: true
+query:
+  select: first
+  count: int
+  ratio: 0.2
+  base: total
+ca:
+  n_clusters: 1024
+  sk_groups: 1
+  temp_teacher: 0.03
+  temp_student: 0.045
+  fix_centroid_norm: true
+  fix_head_g: true
+  centroid_wd_scale: 0.0
+  centroid_lr_scale: 0.025516
+optim:
+  batch_size: 256
+  total_samples: 50000000
+  lr: 0.00025
+  fixed_weight_decay: 0.0125
+  ema_lr_scale: 8.0
+  ema_lr_power: 0.015625
+log:
+  probe_extra_every: 5000000
+  keep_full_every: null
+  offload: false
+probe_extra:
+  mmap: true

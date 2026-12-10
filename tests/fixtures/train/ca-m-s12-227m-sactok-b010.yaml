@@ -1,0 +1,30 @@
+# 試験の入力の学習の設定（configs/train/base.yaml を重ねず，型の既定値に重ねる）．
+version: 2
+name: CA-M-S12-227M-SACT-b0.10
+optim:
+  batch_size: 1024
+  total_samples: 227000000
+  lr_scaling_base: null
+  min_lr: 0.0
+  lr_truncate_cos: 0.8
+  ema_schedule: lr
+  ema_lr_scale: 4.0
+  ema_lr_power: 0.0625
+  betas: [0.9, 0.95]
+  clip_grad: null
+  fixed_weight_decay: 0.025
+  wd_rule: capi
+  norm_wd_scale: 0.1
+log: {sched_record: all, probe_every: 1000000, ckpt_every: 5000000, keep_full_every: 5000000, offload: true, probe_extra_every: 1000000}
+probe_extra: {label_mag: 40x}
+ssl: {method: ca}
+model: {preset: M12, pos: learned, rope_max_freq: null, rope_min_freq: null, rope_register_coords: null, rope_scale_reg_to_visible: null,
+  readout: mean, registers: 16, drop_path: 0.0, norm_kind: rmsnorm, final_norm_affine: false, bias: false, use_layerscale: false,
+  cls_token: false, mask_token: false, init: xavier}
+mask: {kind: inverse, mask_ratio: 0.65}
+query: {select: first, count: ceil, ratio: 0.05}
+ca: {color_context: false, pred_dim: 384, patch_embed_lr_scale: 0.2, pred_pos: sincos, n_clusters: 16384, temp_teacher: 0.06,
+  temp_student: 0.12, centroid_lr_scale: 0.5, centroid_wd_scale: 0.1, sk_groups: 7, cluster_dtype: bfloat16, compile_clustering: true,
+  sinkhorn_iters: 3}
+reg:
+  sac: {weight: 0.1, mode: token}

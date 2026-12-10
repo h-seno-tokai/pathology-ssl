@@ -1,0 +1,112 @@
+# 学習の共通の値．CAPI（Darcet et al., 2025, arXiv 2502.08769）の公開コードの式と値に合わせた CAPI 型（ca）．
+# dense の ViT-S/14，227M サンプル，GPU 1 枚で 1 回の forward 1,024 枚．学習ごとのファイル（--config）と --set で上書きする．
+# 書いていないキーは pathssl/train/schema.py の既定値．実行環境に依存する値（paths．予約の一覧のほか）は configs/train/base.local.yaml
+# （追跡しない）か --set paths.<名前>=... で与える．
+#
+# 公開コードと違う所（資源で決めた値）:
+# - バッチ 1,024（公開コードは 16,384）．
+# - 学習率 1e-3（公開コードの ViT-L/14 も 1e-3）．このリポジトリの CA で，バッチ 1,024 の短い学習（10M サンプル）を学習率
+#   5e-4 と 1e-3 で比べ，1e-3 の方が予測の損失，k 近傍，RankMe のどれも良く，学習も安定だった．学習率は軸として振る．
+# - weight decay 0.0125（一定）．学習率 5e-4 で使っていた 0.025 と，学習率 × weight decay が同じ値．
+# - teacher の係数 (1 − 4 × 学習率)^(1/16)（warmup の後 0.99975）．公開コードの係数 1 − 学習率を，バッチの比 κ = 1/16 で
+#   κ 乗した形（学習率はバッチの平方根の比で 4 倍に読み替える）．
+# - プロトタイプの数 K 1,024（公開コードは 16,384）．位置ごとの Sinkhorn-Knopp で 1 位置のトークンの数（バッチ）÷ K を
+#   公開コードと同じ 1 にする．K，Sinkhorn-Knopp の組，バッチは設定で振る．
+# - 長さ 227M サンプル（約 22 万回の更新．公開コードは 50 万回）．
+# - 大きさ ViT-S/14（公開コードは ViT-L/14）．
+# - 切り出しは病理の画像向けの ECT・反転・回転（公開コードは RandomResizedCrop(0.6, 1.0) と左右反転）．
+# - RoPE のパッチの座標はパッチの中心の画素の位置 ÷ 224（公開コードは格子の各軸を [0, 1] に正規化した座標）．パッチの大きさや
+#   入力の大きさを変えても，入力の画像の上の同じ距離が同じ角度になる．周波数は 2π × 6 から 2π × 6e-4（公開コードは 7 から
+#   7e-4．比は同じ 1e4）．この座標で最大の周波数を 7 にすると，パッチ 16 で隣のパッチの間の角度がちょうど π になり，最大の
+#   周波数の組が右隣と左隣を区別できない．6 ならパッチ 8，14，16 で 1.35，2.36，2.69 ラジアン．
+# - 予測する位置の割合 0.2（公開コードは 0.05）．CAPI の著者が 0.05 は低すぎ，0.2 程度が良いと述べている（公開リポジトリの
+#   issue #11）．
+# - warmup 15%（公開コードは 10%）．CAPI の著者は warmup が速すぎると学習が不健全になると述べている（公開リポジトリの
+#   issue #19）ので長めにする．
+version: 2
+name: null                 # 学習ごとのファイルか --set name=... で与える
+seed: 0
+
+model:
+  preset: D12              # ViT-S（幅 384，12 ブロック，ヘッド 6）
+  patch: 14                # 224 で 16 × 16 = 256 位置
+  img_size: 224
+  registers: 16
+  # 公開コードの backbone の形: RMSNorm（最後は重みなし），bias・LayerScale・CLS・隠し用のトークンなし，xavier
+  norm_kind: rmsnorm
+  final_norm_affine: false
+  bias: false
+  use_layerscale: false
+  cls_token: false
+  mask_token: false
+  init: xavier
+  readout: mean            # 学習中の出力（CLS がない）．評価と途中の評価は predictor で束ねる（readout pred）
+  drop_path: 0.2           # encoder と predictor（公開コードの drop_path_rate）
+  pos: rope2d              # 公開コードの 2 次元の RoPE（角度の並べ方と精度を直したもの．register も回す）
+  rope_coords: pixel       # パッチの座標 = パッチの中心の画素の位置 ÷ rope_ref_size（入力の大きさでは割らない）
+  rope_ref_size: 224
+  rope_max_freq: 6.0
+  rope_min_freq: 6.0e-4
+  rope_register_coords: edge        # 単位正方形の 4 辺
+  rope_scale_reg_to_visible: true   # register の座標を画像ごとに見せたパッチの座標の範囲に写す
+
+ssl:
+  method: ca
+
+mask:
+  kind: inverse_capi       # 公開コードの逆ブロック＋roll（見せる数 N − int(0.65 N)．256 位置で 90）
+  mask_ratio: 0.65
+  roll: true
+
+query:
+  select: first            # 隠した位置の無作為な順の先頭
+  count: int               # 公開コードの式 int(隠した数 × ratio)（256 位置で隠した 166 個から 33 個）
+  ratio: 0.2               # 公開コードは 0.05
+
+ca:
+  color_context: false     # 色の拡張なし
+  pred_dim: 384            # predictor の幅とヘッドの数は encoder と同じ，深さは半分
+  pred_depth: 6
+  pred_heads: 6
+  pred_pos: rope2d         # cross-attention の query と key を encoder と同じ RoPE で回す
+  n_clusters: 1024
+  sk_groups: null          # 位置ごと（1 位置 1,024 トークンを均す）
+  temp_teacher: 0.06
+  temp_student: 0.12
+  sinkhorn_iters: 3
+  cluster_dtype: bfloat16  # 公開コード: head は bfloat16 で計算し，Sinkhorn-Knopp もその型のまま．交差エントロピーは float32
+  compile_clustering: true
+  centroid_lr_scale: 0.5   # 公開コード: クラスタリングの学習率は本体の半分
+  centroid_wd_scale: 0.1   # 公開コード: クラスタリングの weight decay 0.01（本体 0.1 の 0.1 倍）
+  patch_embed_lr_scale: 0.2
+
+optim:
+  schedule: capi           # 公開コードの WarmupThenCosine（warmup は linspace で warmup − 1 回目に最大，総数の後は最後の値）
+  batch_size: 1024
+  accum_steps: 1
+  total_samples: 227000000
+  lr: 1.0e-3
+  lr_scaling_base: null    # バッチに比例させない
+  min_lr: 0.0              # 公開コード: final_value 0
+  warmup: 0.15             # 0 から（公開コードは 10%）
+  warmup_start: 0.0
+  lr_truncate_cos: 0.8
+  betas: [0.9, 0.95]
+  fixed_weight_decay: 0.0125
+  wd_rule: capi            # 公開コード: bias にはかけず，正規化の層は 0.1 倍
+  norm_wd_scale: 0.1
+  ema_schedule: lr         # (1 − 4 × 学習率)^(1/16)
+  ema_lr_scale: 4.0
+  ema_lr_power: 0.0625
+  clip_grad: null          # 勾配の切り詰めなし
+
+log:
+  probe_every: 1000000
+  ckpt_every: 5000000
+  keep_full_every: 5000000
+  offload: true            # SSD の空きが offload_min_free_gb を下回ったら，再開に要らない古い full を paths.offload へ逃がす
+  offload_min_free_gb: 200
+
+paths:
+  # 事前学習から除く患者（TCGA の 3 施設 × 8 がん種．評価の交差ブロック）．相対のパスはリポジトリの根から．null なら除かない
+  reserved: configs/data/reserved_patients.csv

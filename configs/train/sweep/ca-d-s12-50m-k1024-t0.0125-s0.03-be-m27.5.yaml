@@ -1,0 +1,37 @@
+# CAPI 型の隠し方の探索の 1 本．BEiT 型の長方形でちょうどの枚数＋rollで 27.5% を隠す，teacher の温度 0.0125，student の温度 0.03．
+# base.yaml に重ねて使う（pathssl-train run --config configs/train/base.yaml --config configs/train/sweep/ca-d-s12-50m-k1024-t0.0125-s0.03-be-m27.5.yaml）．
+# 書いていないキーは base.yaml のまま．
+name: CA-D-S12-50M-K1024-T0.0125-S0.03-BE-M27.5
+model:
+  drop_path: 0.0
+mask:
+  kind: beit
+  mask_ratio: 0.275
+  roll: true
+query:
+  select: first
+  count: int
+  ratio: 0.2
+  base: total
+ca:
+  n_clusters: 1024
+  sk_groups: 1
+  temp_teacher: 0.0125
+  temp_student: 0.03
+  fix_centroid_norm: true
+  fix_head_g: true
+  centroid_wd_scale: 0.0
+  centroid_lr_scale: 0.025516
+optim:
+  batch_size: 256
+  total_samples: 50000000
+  lr: 0.00025
+  fixed_weight_decay: 0.0125
+  ema_lr_scale: 8.0
+  ema_lr_power: 0.015625
+log:
+  probe_extra_every: 5000000
+  keep_full_every: null
+  offload: false
+probe_extra:
+  mmap: true

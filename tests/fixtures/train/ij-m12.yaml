@@ -1,0 +1,14 @@
+# 試験の入力の学習の設定（configs/train/base.yaml を重ねず，型の既定値に重ねる）．
+version: 2
+name: IJ-M12
+optim: {warmup: 0.05, warmup_start: 0.1}
+log: {sched_record: all}
+probe_extra: {label_mag: 40x}
+ssl: {method: ijepa}
+model: {preset: M12, pos: learned, rope_max_freq: null, rope_min_freq: null, rope_register_coords: null, rope_scale_reg_to_visible: null}
+mask:
+  kind: multiblock
+  n_targets: 4
+  target_scale: [0.15, 0.2]
+  target_aspect: [0.75, 1.5]
+  context_scale: [0.85, 1.0]

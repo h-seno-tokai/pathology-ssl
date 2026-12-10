@@ -1,0 +1,26 @@
+# 試験の入力の学習の設定（configs/train/base.yaml を重ねず，型の既定値に重ねる）．
+version: 2
+name: CA-M12+
+optim:
+  lr: 0.001
+  ema_schedule: lr
+  betas: [0.9, 0.95]
+  warmup_start: 0.1
+  router_weight_decay: 0.0
+  fixed_weight_decay: 0.1
+log: {sched_record: all, keep_full_every: 5000000, offload: true}
+probe_extra: {label_mag: 40x}
+ssl: {method: ca}
+model:
+  preset: M12
+  pos: learned
+  rope_max_freq: null
+  rope_min_freq: null
+  rope_register_coords: null
+  rope_scale_reg_to_visible: null
+  registers: 16
+  moe: {gate_norm: topk, route_scale: 3.0, count: patches, balance: bias}
+mask: {kind: inverse, mask_ratio: 0.65}
+query: {select: first, count: ceil, ratio: 0.05}
+ca: {color_context: false, pred_dim: 384, patch_embed_lr_scale: 0.2, pred_pos: sincos, n_clusters: 256, temp_teacher: 0.06,
+  temp_student: 0.12, centroid_lr_scale: 0.5, sinkhorn_iters: 3}

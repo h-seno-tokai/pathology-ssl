@@ -1,0 +1,67 @@
+# パッチトークンの評価の設定．実行環境に依存する値（paths），データの列の名前，症例の組，評価するモデルは書かない．
+# 同じ場所の base.local.yaml（追跡しない）か --config で与える．
+
+paths:
+  nuclei_table: null    # 核の表（CSV．画像，核，症例，種類，外接する箱の列）
+  nuclei_json: null     # 核の輪郭（<画像><json_suffix>.json．nuc の下に核ごとの contour（(x, y) の並び））のディレクトリ
+  nuclei_images: null   # 画像（<画像><image_suffix>）のディレクトリ
+  nuclei_data: null     # nuclei-prepare の出力（.pt）
+  nuclei_layers: null   # nuclei-layers の出力（<モデル>/feats.npy と meta.npz）の置き場
+  out: null             # 結果の置き場（<課題>/<モデル>/）
+  segpath_zenodo: null  # SegPath の圧縮ファイル（<抗体>_<種類>.tar.gz）と <抗体>_fileinfo.csv の置き場
+  segpath_tiles: null   # 切り分けた入力の置き場（<課題>/{train,val,test}/ と <課題>/index.csv）
+  hf_cache: null        # Hugging Face の重みのキャッシュ（オフラインで読む）
+
+# 評価するモデル（configs/bench/base.yaml と同じ書き方）．例:
+#   - {name: D12, ckpt: <teacher_*.pt>}
+#   - {name: D12-untrained, preset: D12, model: {layerscale: 1.0}}
+#   - {name: UNI2-h, kind: uni2h}
+#   - {name: Virchow2, kind: virchow2}
+models: []
+
+batch: 64               # ViT に通す切り出しの数
+
+probe:
+  c_min: 1.0e-6         # 正則化の係数 C の候補（対数で等間隔）
+  c_max: 1.0e+5
+  n_c: 8
+  max_iter: 1000        # L-BFGS の反復の上限
+
+nuclei:
+  classes: null         # 種類の名前（表の値）の並び
+  columns: {}           # 表の列の名前 {case, image, nucleus, type, left, right, top, bottom: <列の名前>}
+  json_suffix: ""
+  image_suffix: .tif
+  folds: null           # 組ごとの評価用の症例の並び（どの組にもない症例は，どの組でも学習用）
+  crop: 224             # 切り出しの 1 辺（縮めない）
+  n_crops: 32           # 画像 1 枚あたりの切り出しの位置の数（それぞれ回転と反転の 8 通り）
+  n_pixels: 64          # 切り出し 1 枚あたりの学習用の画素
+  inner: 4              # C を選ぶ交差検証の組の数
+  seed: 0
+  expect: null          # 確かめる数 {total: <使う核>, folds: [<組ごとの評価用の核>]}（合わなければ止める）
+
+nuclei_head:            # 全ブロックの出力を読む Transformer のヘッド（nuclei-head）
+  mode: tokens          # tokens（核の範囲のトークンと CLS・register をブロックごとに並べる）か pool（ブロックごとに核の範囲を平均）
+  dim: 256
+  depth: 2
+  heads: 8
+  drop: 0.1
+  lr: 3.0e-4
+  weight_decay: 0.05
+  batch: 128
+  epochs: 30            # 学習率の予定の長さ（止めるエポックは内側の交差検証で選ぶ）
+  warmup_epochs: 2
+  seed: 0
+
+segpath:
+  # 課題（圧縮ファイルの名前．<抗体>_<種類>）
+  tasks: [panCK_Epithelium, aSMA_SmoothMuscle, CD235a_RBC, ERG_Endothelium, CD45RB_Leukocyte, CD3CD20_Lymphocyte,
+          MNDA_MyeloidCell, MIST1_PlasmaCell]
+  n_train: 2000         # 公式の学習用から選ぶ元の画像の数
+  n_val: 500            # 公式の検証用から選ぶ元の画像の数（評価用はすべて）
+  n_pixels: 64          # 学習用の入力 1 枚あたりの画素
+  seed: 0
+  workers: 6            # 入力を読む / 切り分けるプロセスの数
+  n_boot: 1000          # スライドを単位にしたブートストラップの回数
+  bound_grids: [14, 16] # 上限の目安のトークンの格子
+  pairs: []             # 差の区間を出すモデルの組（[A, B] で A − B）

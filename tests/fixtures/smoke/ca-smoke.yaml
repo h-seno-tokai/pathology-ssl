@@ -1,0 +1,30 @@
+# CAPI 型（ssl.method: ca）の動作確認．configs/train/base.yaml に重ねる．
+# 小さな ViT（幅 96，4 ブロック），CPU，バッチ 8，10 回の更新．
+name: CA-D-T4-SMOKE
+model:
+  width: 96
+  depth: 4
+  heads: 3
+  registers: 4
+  drop_path: 0.0
+ca:
+  pred_dim: 96
+  pred_depth: 2
+  pred_heads: 3
+  n_clusters: 64
+  sk_groups: 1             # バッチの全トークンを 1 組で均す（1 位置 8 トークンでは 64 個に配れない）
+  compile_clustering: false
+optim:
+  compile: false
+  batch_size: 8
+  total_samples: 80
+data:
+  workers: 1
+  prefetch: 2
+log:
+  scalar_every: 1
+  window: 5
+  probe_every: 1000000
+  ckpt_every: 80
+  keep_full_every: null
+  offload: false

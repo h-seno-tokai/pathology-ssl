@@ -1,0 +1,331 @@
+{
+ "bound": {
+  "frame": [
+   "name",
+   "slide",
+   "tp",
+   "fp",
+   "fn",
+   "tn"
+  ],
+  "rows": 18,
+  "sha": "c96dedf6884ae7e3651ca2b1"
+ },
+ "evaluate": {
+  "C": {
+   "float": "0x1.0000000000000p+0"
+  },
+  "n_train_tiles": 18,
+  "n_val_tiles": 9,
+  "tiles": {
+   "frame": [
+    "name",
+    "slide",
+    "tp",
+    "fp",
+    "fn",
+    "tn"
+   ],
+   "rows": 18,
+   "sha": "7978a9e5e0bc9165acd98704"
+  },
+  "val_dice": {
+   "0.01": {
+    "float": "0x1.345cef8aa146fp-1"
+   },
+   "1.0": {
+    "float": "0x1.cb4495ed7e0d0p-1"
+   },
+   "100.0": {
+    "float": "0x1.c7adf61c7adf6p-1"
+   }
+  }
+ },
+ "index": {
+  "frame": [
+   "name",
+   "image",
+   "slide",
+   "split",
+   "row",
+   "col"
+  ],
+  "rows": 45,
+  "sha": "524db39921d6ce3edeb99613"
+ },
+ "tiles": {
+  "index.csv": {
+   "text": "ebc0dc6b802ada888759f1af"
+  },
+  "test/ab_Type_11_004000_002000_00_HE.png": {
+   "bytes": "3149b8603700ba491e71b16b"
+  },
+  "test/ab_Type_11_004000_002000_00_mask.png": {
+   "bytes": "25aad13d909d578face0199f"
+  },
+  "test/ab_Type_11_004000_002000_01_HE.png": {
+   "bytes": "40f047c6c3ee1902997c6281"
+  },
+  "test/ab_Type_11_004000_002000_01_mask.png": {
+   "bytes": "79968dc72fa32762e8ab2e52"
+  },
+  "test/ab_Type_11_004000_002000_02_HE.png": {
+   "bytes": "34f55ad94d0d4a4879eb6638"
+  },
+  "test/ab_Type_11_004000_002000_02_mask.png": {
+   "bytes": "7ffbd282828eb05a38990746"
+  },
+  "test/ab_Type_11_004000_002000_10_HE.png": {
+   "bytes": "31f87b9dedd896fe2c919bda"
+  },
+  "test/ab_Type_11_004000_002000_10_mask.png": {
+   "bytes": "c638c29e06103e993e6b0716"
+  },
+  "test/ab_Type_11_004000_002000_11_HE.png": {
+   "bytes": "8d9a9ca22d3b724e332be900"
+  },
+  "test/ab_Type_11_004000_002000_11_mask.png": {
+   "bytes": "128b65235bb4ed44de3ddd9e"
+  },
+  "test/ab_Type_11_004000_002000_12_HE.png": {
+   "bytes": "53661bc29af2a42071944490"
+  },
+  "test/ab_Type_11_004000_002000_12_mask.png": {
+   "bytes": "fc104bf6124a2e8fd8f1d94d"
+  },
+  "test/ab_Type_11_004000_002000_20_HE.png": {
+   "bytes": "ef7db167da734b789b851f83"
+  },
+  "test/ab_Type_11_004000_002000_20_mask.png": {
+   "bytes": "908fbb01cd2cde61df85eec0"
+  },
+  "test/ab_Type_11_004000_002000_21_HE.png": {
+   "bytes": "0aab5ea6991519d6548fb84f"
+  },
+  "test/ab_Type_11_004000_002000_21_mask.png": {
+   "bytes": "d709a50f3b6c684b1afe4616"
+  },
+  "test/ab_Type_11_004000_002000_22_HE.png": {
+   "bytes": "0513c22e9e1e5535d6c27a5a"
+  },
+  "test/ab_Type_11_004000_002000_22_mask.png": {
+   "bytes": "c74d31f07b8321c2fa2942ae"
+  },
+  "test/ab_Type_12_005000_002000_00_HE.png": {
+   "bytes": "60ff69e8275c4da66e978406"
+  },
+  "test/ab_Type_12_005000_002000_00_mask.png": {
+   "bytes": "9c8f268afc2c426e87c1158a"
+  },
+  "test/ab_Type_12_005000_002000_01_HE.png": {
+   "bytes": "d6418928c15cf11195ea9327"
+  },
+  "test/ab_Type_12_005000_002000_01_mask.png": {
+   "bytes": "5d1497a02ed2193e9b8c761c"
+  },
+  "test/ab_Type_12_005000_002000_02_HE.png": {
+   "bytes": "665c2860744bb750fa814cfd"
+  },
+  "test/ab_Type_12_005000_002000_02_mask.png": {
+   "bytes": "362e20c3ad8845a3b0a46962"
+  },
+  "test/ab_Type_12_005000_002000_10_HE.png": {
+   "bytes": "13eb536d5cb07fe23a50ef0d"
+  },
+  "test/ab_Type_12_005000_002000_10_mask.png": {
+   "bytes": "82c3eee45061f39bbfdaa7bf"
+  },
+  "test/ab_Type_12_005000_002000_11_HE.png": {
+   "bytes": "284dd024e3861896c3c800ff"
+  },
+  "test/ab_Type_12_005000_002000_11_mask.png": {
+   "bytes": "7205a101f2b8b04c1c8adc4a"
+  },
+  "test/ab_Type_12_005000_002000_12_HE.png": {
+   "bytes": "15335e9ed04c4de738a119dc"
+  },
+  "test/ab_Type_12_005000_002000_12_mask.png": {
+   "bytes": "ebbdf7471369512a7f3a9ab0"
+  },
+  "test/ab_Type_12_005000_002000_20_HE.png": {
+   "bytes": "39aeb3b973fd9e7d3cd8904d"
+  },
+  "test/ab_Type_12_005000_002000_20_mask.png": {
+   "bytes": "128b65235bb4ed44de3ddd9e"
+  },
+  "test/ab_Type_12_005000_002000_21_HE.png": {
+   "bytes": "b8cdead6114c5bfd90cee7a2"
+  },
+  "test/ab_Type_12_005000_002000_21_mask.png": {
+   "bytes": "0cf3dae9e7cf0b74ae968258"
+  },
+  "test/ab_Type_12_005000_002000_22_HE.png": {
+   "bytes": "81fb15f58a6f64d21d0ccd1c"
+  },
+  "test/ab_Type_12_005000_002000_22_mask.png": {
+   "bytes": "5e4c570b061b568b3c7f6e6a"
+  },
+  "train/ab_Type_11_001000_002000_00_HE.png": {
+   "bytes": "70611b3a1fbc170684e466a0"
+  },
+  "train/ab_Type_11_001000_002000_00_mask.png": {
+   "bytes": "0dfd40ebd30f721566a3a9d7"
+  },
+  "train/ab_Type_11_001000_002000_01_HE.png": {
+   "bytes": "ff498704813d3edbdb48f282"
+  },
+  "train/ab_Type_11_001000_002000_01_mask.png": {
+   "bytes": "ee62426a84de5bd0b0db103e"
+  },
+  "train/ab_Type_11_001000_002000_02_HE.png": {
+   "bytes": "5afbf92d9c08b249c4148fdc"
+  },
+  "train/ab_Type_11_001000_002000_02_mask.png": {
+   "bytes": "0414e68f671f1ad1de78b964"
+  },
+  "train/ab_Type_11_001000_002000_10_HE.png": {
+   "bytes": "3ee27918def0196fa55deda2"
+  },
+  "train/ab_Type_11_001000_002000_10_mask.png": {
+   "bytes": "9971b0c11c731e0bf243fa02"
+  },
+  "train/ab_Type_11_001000_002000_11_HE.png": {
+   "bytes": "5ba48e926d0c830cbb03bbed"
+  },
+  "train/ab_Type_11_001000_002000_11_mask.png": {
+   "bytes": "73fa7f8d6c37ab28fbe9a1de"
+  },
+  "train/ab_Type_11_001000_002000_12_HE.png": {
+   "bytes": "1e4a1c5e4ce62cc86263e644"
+  },
+  "train/ab_Type_11_001000_002000_12_mask.png": {
+   "bytes": "5299e1e370312fef239b09cf"
+  },
+  "train/ab_Type_11_001000_002000_20_HE.png": {
+   "bytes": "781c71e8e7ff9b276848f6c5"
+  },
+  "train/ab_Type_11_001000_002000_20_mask.png": {
+   "bytes": "49abfb43569f082b87d966a8"
+  },
+  "train/ab_Type_11_001000_002000_21_HE.png": {
+   "bytes": "0cf4944d5bd943a998b769f7"
+  },
+  "train/ab_Type_11_001000_002000_21_mask.png": {
+   "bytes": "e95843f4f8d1a943ef9f8892"
+  },
+  "train/ab_Type_11_001000_002000_22_HE.png": {
+   "bytes": "bd08afe0048a89999b9a704a"
+  },
+  "train/ab_Type_11_001000_002000_22_mask.png": {
+   "bytes": "128b65235bb4ed44de3ddd9e"
+  },
+  "train/ab_Type_12_002000_002000_00_HE.png": {
+   "bytes": "ad4ad323abf1b764e689a8d0"
+  },
+  "train/ab_Type_12_002000_002000_00_mask.png": {
+   "bytes": "4f98891b6f232210f6a90fde"
+  },
+  "train/ab_Type_12_002000_002000_01_HE.png": {
+   "bytes": "b52b11b89bf553ab881732b3"
+  },
+  "train/ab_Type_12_002000_002000_01_mask.png": {
+   "bytes": "128b65235bb4ed44de3ddd9e"
+  },
+  "train/ab_Type_12_002000_002000_02_HE.png": {
+   "bytes": "2a851f117cacb54cd529a6ca"
+  },
+  "train/ab_Type_12_002000_002000_02_mask.png": {
+   "bytes": "f594c09b366865068709550b"
+  },
+  "train/ab_Type_12_002000_002000_10_HE.png": {
+   "bytes": "aa5675d600affaa9555c7f4a"
+  },
+  "train/ab_Type_12_002000_002000_10_mask.png": {
+   "bytes": "8e7e2e2b7993d7d5e5843c9c"
+  },
+  "train/ab_Type_12_002000_002000_11_HE.png": {
+   "bytes": "b96c3b520edb0e1821c31cb1"
+  },
+  "train/ab_Type_12_002000_002000_11_mask.png": {
+   "bytes": "02413185cd6de7d85d30068f"
+  },
+  "train/ab_Type_12_002000_002000_12_HE.png": {
+   "bytes": "1082e1ca2b895104613293ca"
+  },
+  "train/ab_Type_12_002000_002000_12_mask.png": {
+   "bytes": "51cb096d569cc2b9c5189b9f"
+  },
+  "train/ab_Type_12_002000_002000_20_HE.png": {
+   "bytes": "169822113a1086073275ce4b"
+  },
+  "train/ab_Type_12_002000_002000_20_mask.png": {
+   "bytes": "505cc7f04993884018f2fe5d"
+  },
+  "train/ab_Type_12_002000_002000_21_HE.png": {
+   "bytes": "d005541facfd5d5dfad0f00d"
+  },
+  "train/ab_Type_12_002000_002000_21_mask.png": {
+   "bytes": "dc8baa48c0f87de7531d3d93"
+  },
+  "train/ab_Type_12_002000_002000_22_HE.png": {
+   "bytes": "6d4abe6f3bdcb1b7808056be"
+  },
+  "train/ab_Type_12_002000_002000_22_mask.png": {
+   "bytes": "8288cf901667dad226397e40"
+  },
+  "val/ab_Type_10_003000_002000_00_HE.png": {
+   "bytes": "a6b30d2553ceede720be272a"
+  },
+  "val/ab_Type_10_003000_002000_00_mask.png": {
+   "bytes": "abcc2982012e7ee81dbb1391"
+  },
+  "val/ab_Type_10_003000_002000_01_HE.png": {
+   "bytes": "8bb89a976826b74da6e6df6c"
+  },
+  "val/ab_Type_10_003000_002000_01_mask.png": {
+   "bytes": "81d8c63a6920f917befd32c7"
+  },
+  "val/ab_Type_10_003000_002000_02_HE.png": {
+   "bytes": "9699ad0579c908728fdbbfae"
+  },
+  "val/ab_Type_10_003000_002000_02_mask.png": {
+   "bytes": "39fc7062259e6e802daf5538"
+  },
+  "val/ab_Type_10_003000_002000_10_HE.png": {
+   "bytes": "d0cdad5476b73dfc6da236b4"
+  },
+  "val/ab_Type_10_003000_002000_10_mask.png": {
+   "bytes": "3f08714a410dbe16c67b4ad4"
+  },
+  "val/ab_Type_10_003000_002000_11_HE.png": {
+   "bytes": "16de33d9f891269091368e1a"
+  },
+  "val/ab_Type_10_003000_002000_11_mask.png": {
+   "bytes": "5023834182c11e1b6b9c91aa"
+  },
+  "val/ab_Type_10_003000_002000_12_HE.png": {
+   "bytes": "e174a42b45e51fcb68852fcb"
+  },
+  "val/ab_Type_10_003000_002000_12_mask.png": {
+   "bytes": "f6839aef82ee9be94aa5c991"
+  },
+  "val/ab_Type_10_003000_002000_20_HE.png": {
+   "bytes": "133666322d339d1dd18c67cc"
+  },
+  "val/ab_Type_10_003000_002000_20_mask.png": {
+   "bytes": "8f71879784314fd56a1cdc5d"
+  },
+  "val/ab_Type_10_003000_002000_21_HE.png": {
+   "bytes": "f351e2a6e6618f8c4901bde5"
+  },
+  "val/ab_Type_10_003000_002000_21_mask.png": {
+   "bytes": "8ce81a47b8b7c1cf9c99128a"
+  },
+  "val/ab_Type_10_003000_002000_22_HE.png": {
+   "bytes": "ccc4016f993ed879fdd083c6"
+  },
+  "val/ab_Type_10_003000_002000_22_mask.png": {
+   "bytes": "05d28d0f69f34d71bca45712"
+  }
+ }
+}

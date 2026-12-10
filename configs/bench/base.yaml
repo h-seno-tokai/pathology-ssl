@@ -1,0 +1,47 @@
+# 下流タスクによる評価の設定．実行環境に依存する値（paths）と，クラス・数の名前は書かない．
+# 同じ場所の base.local.yaml（追跡しない）か --override で与える．
+
+paths:
+  labels: null       # 症例のラベルの表（CSV．1 列目が症例 ID，2 列目がラベル）
+  subgroups: null    # 症例の細分の表（CSV．1 列目が症例 ID，2 列目が細分）．層ごとの正解率に使う（任意）
+  exclude: null      # 数の回帰から除く症例の一覧（CSV．1 列目が症例 ID）（任意）
+  records: null      # マスクの記録（<症例 ID>.json）のディレクトリ
+  slides: null       # スライド（<症例 ID>.svs）のディレクトリ
+  allowed: null      # 領域を取ってよいマスの一覧（<症例 ID>.parquet か .csv）のディレクトリ（任意）
+  objects: null      # 領域の物体の輪郭と種類の表（parquet．ルーティングの解析に使う）
+  work: null         # 結果の置き場
+  local: null        # 実行のときのローカルの置き場（work と同じ構成）
+  stage: null        # スライドを写す一時の置き場
+  hf_cache: null     # Hugging Face の重みのキャッシュ（オフラインで読む）
+
+# 評価するモデル．例:
+#   - {name: D12, ckpt: <teacher_*.pt>}
+#   - {name: R18, ckpt: <teacher_*.pt>, iters: [1, 2, 3], seed_offsets: [0, 1000000]}
+#   - {name: D12-untrained, preset: D12, model: {layerscale: 1.0}}
+#   - {name: Virchow2, kind: virchow2}
+models: []
+
+classes: null        # クラスの名前と番号の順（null ならラベルの名前の順）
+count_targets: null  # 数える種類の列の名前（regions40.parquet の列）
+
+extract:
+  tiles: 100         # 症例ごとのタイルの数
+  regions: 25        # 症例ごとの領域の数
+  batch: 256
+  save_every: 20     # 途中の結果を書くバッチの間隔
+  ahead: 4           # 処理より先に写すスライドの数
+  workers: 2         # 並行して写す数
+
+cls:
+  seeds: 5
+  settings: {lr: 1.0e-3, weight_decay: 0.01, batch: 32, max_epochs: 100, patience: 20}
+
+count:
+  seeds: 3
+  settings: {lr: 1.0e-3, weight_decay: 0.01, batch: 256, epochs: 30}
+
+routing:
+  object_types: null # 物体の種類の数（判定を保留したものを含む）
+
+summary:
+  pairs: []          # 差の区間を出すタグの組（[A, B]）

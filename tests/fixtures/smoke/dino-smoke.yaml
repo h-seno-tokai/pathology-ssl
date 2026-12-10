@@ -1,0 +1,27 @@
+# DINO と iBOT（ssl.method: dino）の動作確認．configs/train/dino/base.yaml に重ねる．
+# 小さな ViT（幅 96，4 ブロック），CPU，バッチ 8，10 回の更新．
+name: DI-D-T4-SMOKE
+model:
+  width: 96
+  depth: 4
+  heads: 3
+  patch: 14
+ssl:
+  out_dim: 256
+  head_hidden: 256
+  head_bottleneck: 64
+optim:
+  compile: false
+  batch_size: 8
+  total_samples: 80
+data:
+  workers: 1
+  prefetch: 2
+log:
+  scalar_every: 1
+  window: 5
+  probe_every: 1000000
+  ckpt_every: 80
+  keep_full: 1
+augment:
+  local_size: 98

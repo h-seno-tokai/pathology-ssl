@@ -1,0 +1,5340 @@
+{
+ "all.csv": {
+  "text": "6472c1e7f703a2c16d89f446"
+ },
+ "all.json": [
+  {
+   "dir": "<root>/out",
+   "hi": {
+    "float": "0x1.070c97ec05c14p-4"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "-0x1.1b86d49182400p-7"
+   },
+   "metric": "mag_r2",
+   "model": "<run>",
+   "n_slides": 2,
+   "n_tiles": 45,
+   "r2": {
+    "float": "0x1.f99933c658c74p-5"
+   },
+   "value": {
+    "float": "-0x1.1b86d49182400p-7"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "40x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "40x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "40x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "40x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "40x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "40x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "40x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "40x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "20x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "20x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "20x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "20x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "20x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "20x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "20x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "20x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "10x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "10x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "10x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "10x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "10x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "10x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "10x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "10x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "5x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "5x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "5x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "5x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "5x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "5x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "5x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "5x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "40x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "40x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "40x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "40x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "40x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "40x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "40x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "40x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "20x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "20x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "20x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "20x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "20x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "20x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "20x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "20x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "10x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "10x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "10x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "10x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "10x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "10x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "10x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "10x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "5x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "5x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "5x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "5x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "5x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "5x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "5x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "5x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "dir": "<root>/out",
+   "hi": {
+    "float": "0x1.a11ae169b84dbp-4"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "-0x1.d85ca15d68f00p-7"
+   },
+   "metric": "mag_r2",
+   "model": "<run>",
+   "n_slides": 2,
+   "n_tiles": 45,
+   "r2": {
+    "float": "0x1.cdaeec5570874p-5"
+   },
+   "value": {
+    "float": "-0x1.d85ca15d68f00p-7"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "40x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "40x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "40x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "40x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "40x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "40x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "40x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "40x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "20x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "20x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "20x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "20x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "20x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "20x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "20x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "20x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "10x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "10x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "10x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "10x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "10x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "10x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "10x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "10x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "5x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "5x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "5x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "5x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "5x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "5x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "5x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "dir": "<root>/out",
+   "gallery": "5x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "40x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "40x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "40x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "40x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "40x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "40x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "40x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "40x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "20x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "20x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "20x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "20x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "20x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "20x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "20x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "20x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "10x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "10x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "10x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "10x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "10x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "10x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "10x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "10x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "5x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "5x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "5x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "5x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "5x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "5x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "5x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "dir": "<root>/out",
+   "gallery": "5x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "model": "<run>",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "child": "40x",
+   "cos_neighbor": {
+    "float": "0x1.fffffc0000000p-1"
+   },
+   "cos_parent": {
+    "float": "0x1.fffffa0000000p-1"
+   },
+   "dir": "<root>/out",
+   "hi": {
+    "float": "0x1.8000000000000p-2"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x1.8000000000000p-2"
+   },
+   "metric": "parent_vs_neighbor",
+   "model": "<run>",
+   "n_pairs": 4,
+   "n_slides": 1,
+   "parent": "10x",
+   "value": {
+    "float": "0x1.8000000000000p-2"
+   }
+  },
+  {
+   "child": "20x",
+   "cos_neighbor": {
+    "float": "0x1.fffffc0000000p-1"
+   },
+   "cos_parent": {
+    "float": "0x1.fffffc0000000p-1"
+   },
+   "dir": "<root>/out",
+   "hi": {
+    "float": "0x1.399999999999ap-1"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x1.8000000000000p-2"
+   },
+   "metric": "parent_vs_neighbor",
+   "model": "<run>",
+   "n_pairs": 8,
+   "n_slides": 2,
+   "parent": "5x",
+   "value": {
+    "float": "0x1.0000000000000p-1"
+   }
+  },
+  {
+   "child": "40x",
+   "cos_neighbor": {
+    "float": "0x1.4c7d700000000p-1"
+   },
+   "cos_parent": {
+    "float": "0x1.290c020000000p-1"
+   },
+   "dir": "<root>/out",
+   "hi": {
+    "float": "0x1.0000000000000p-2"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x1.0000000000000p-2"
+   },
+   "metric": "parent_vs_neighbor",
+   "model": "<run>",
+   "n_pairs": 4,
+   "n_slides": 1,
+   "parent": "10x",
+   "value": {
+    "float": "0x1.0000000000000p-2"
+   }
+  },
+  {
+   "child": "20x",
+   "cos_neighbor": {
+    "float": "0x1.05141e0000000p-1"
+   },
+   "cos_parent": {
+    "float": "0x1.23a2600000000p-1"
+   },
+   "dir": "<root>/out",
+   "hi": {
+    "float": "0x1.0000000000000p-1"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x1.0cccccccccccdp-2"
+   },
+   "metric": "parent_vs_neighbor",
+   "model": "<run>",
+   "n_pairs": 8,
+   "n_slides": 2,
+   "parent": "5x",
+   "value": {
+    "float": "0x1.8000000000000p-2"
+   }
+  }
+ ],
+ "holdout.pt": {
+  "iters": [
+   null
+  ],
+  "mean": {
+   "m025": {
+    "None": [
+     {
+      "sha": "65fc4f99c243be5bcc00e454",
+      "shape": [
+       3,
+       64
+      ],
+      "tensor": "torch.float32"
+     },
+     {
+      "sha": "93eea79f81409fbdbddfbd82",
+      "shape": [
+       3
+      ],
+      "tensor": "torch.float32"
+     }
+    ]
+   },
+   "m050": {
+    "None": [
+     {
+      "sha": "780330820e50cf2f414618bd",
+      "shape": [
+       3,
+       64
+      ],
+      "tensor": "torch.float32"
+     },
+     {
+      "sha": "13e3d230f26b385e9eca44b5",
+      "shape": [
+       3
+      ],
+      "tensor": "torch.float32"
+     }
+    ]
+   },
+   "m100": {
+    "None": [
+     {
+      "sha": "c557574593fe27e99955f041",
+      "shape": [
+       3,
+       64
+      ],
+      "tensor": "torch.float32"
+     },
+     {
+      "sha": "34ad7832b0ba405cfbc92ba2",
+      "shape": [
+       3
+      ],
+      "tensor": "torch.float32"
+     }
+    ]
+   },
+   "m200": {
+    "None": [
+     {
+      "sha": "217ab9df8b05aba3e425acd4",
+      "shape": [
+       3,
+       64
+      ],
+      "tensor": "torch.float32"
+     },
+     {
+      "sha": "8862443f37967b67cd2e3488",
+      "shape": [
+       3
+      ],
+      "tensor": "torch.float32"
+     }
+    ]
+   }
+  },
+  "mean_patch": {
+   "m025": {
+    "None": [
+     {
+      "sha": "4c47509fc16b27dac9cae2ec",
+      "shape": [
+       3,
+       64
+      ],
+      "tensor": "torch.float32"
+     },
+     {
+      "sha": "93eea79f81409fbdbddfbd82",
+      "shape": [
+       3
+      ],
+      "tensor": "torch.float32"
+     }
+    ]
+   },
+   "m050": {
+    "None": [
+     {
+      "sha": "12668f6b7071fb7714a771b5",
+      "shape": [
+       3,
+       64
+      ],
+      "tensor": "torch.float32"
+     },
+     {
+      "sha": "13e3d230f26b385e9eca44b5",
+      "shape": [
+       3
+      ],
+      "tensor": "torch.float32"
+     }
+    ]
+   },
+   "m100": {
+    "None": [
+     {
+      "sha": "49f2b76ebf653d757c2f82f9",
+      "shape": [
+       3,
+       64
+      ],
+      "tensor": "torch.float32"
+     },
+     {
+      "sha": "34ad7832b0ba405cfbc92ba2",
+      "shape": [
+       3
+      ],
+      "tensor": "torch.float32"
+     }
+    ]
+   },
+   "m200": {
+    "None": [
+     {
+      "sha": "292964f5714f932c77a5553d",
+      "shape": [
+       3,
+       64
+      ],
+      "tensor": "torch.float32"
+     },
+     {
+      "sha": "8862443f37967b67cd2e3488",
+      "shape": [
+       3
+      ],
+      "tensor": "torch.float32"
+     }
+    ]
+   }
+  },
+  "readout": "cls",
+  "routes": {
+   "m025": {},
+   "m050": {},
+   "m100": {},
+   "m200": {}
+  },
+  "set": "holdout",
+  "slides": {
+   "array": "int64",
+   "sha": "ab25350e3e65efebe2458446",
+   "shape": [
+    3
+   ]
+  },
+  "tiles": {
+   "m025": {
+    "feat": {
+     "None": {
+      "sha": "511dac8d36f877e4a4d97145",
+      "shape": [
+       16,
+       64
+      ],
+      "tensor": "torch.float16"
+     }
+    },
+    "feat_patch": {
+     "None": {
+      "sha": "a9c1b2d8f3f44e03b81b226d",
+      "shape": [
+       16,
+       64
+      ],
+      "tensor": "torch.float16"
+     }
+    },
+    "row": {
+     "array": "int64",
+     "sha": "cfd129a7dffd53072a993b4d",
+     "shape": [
+      16
+     ]
+    },
+    "slide": {
+     "array": "int64",
+     "sha": "617e68376fdabdad143eeb7e",
+     "shape": [
+      16
+     ]
+    }
+   },
+   "m050": {
+    "feat": {
+     "None": {
+      "sha": "a2211d5afc7322af03f1a859",
+      "shape": [
+       24,
+       64
+      ],
+      "tensor": "torch.float16"
+     }
+    },
+    "feat_patch": {
+     "None": {
+      "sha": "fc9644571990f3b1e8df965c",
+      "shape": [
+       24,
+       64
+      ],
+      "tensor": "torch.float16"
+     }
+    },
+    "row": {
+     "array": "int64",
+     "sha": "6587831af03a06dd2d3876de",
+     "shape": [
+      24
+     ]
+    },
+    "slide": {
+     "array": "int64",
+     "sha": "a0dfe26ddcbb8e1b22cc4e76",
+     "shape": [
+      24
+     ]
+    }
+   },
+   "m100": {
+    "feat": {
+     "None": {
+      "sha": "451c2d4868f2f9ad5ab5cacf",
+      "shape": [
+       9,
+       64
+      ],
+      "tensor": "torch.float16"
+     }
+    },
+    "feat_patch": {
+     "None": {
+      "sha": "509785950d38956d55c88b0d",
+      "shape": [
+       9,
+       64
+      ],
+      "tensor": "torch.float16"
+     }
+    },
+    "row": {
+     "array": "int64",
+     "sha": "419ce84f0e9d892643ed1279",
+     "shape": [
+      9
+     ]
+    },
+    "slide": {
+     "array": "int64",
+     "sha": "5d2dde01bcb4e806b78169e8",
+     "shape": [
+      9
+     ]
+    }
+   },
+   "m200": {
+    "feat": {
+     "None": {
+      "sha": "a45a134ad73fba2e31ede7ad",
+      "shape": [
+       9,
+       64
+      ],
+      "tensor": "torch.float16"
+     }
+    },
+    "feat_patch": {
+     "None": {
+      "sha": "4013a55ebd3194ee839b97ac",
+      "shape": [
+       9,
+       64
+      ],
+      "tensor": "torch.float16"
+     }
+    },
+    "row": {
+     "array": "int64",
+     "sha": "419ce84f0e9d892643ed1279",
+     "shape": [
+      9
+     ]
+    },
+    "slide": {
+     "array": "int64",
+     "sha": "4604000c477bc1e8bc497f5e",
+     "shape": [
+      9
+     ]
+    }
+   }
+  }
+ },
+ "scale.csv": {
+  "text": "8ea6eacb79719c238f0eb9cd"
+ },
+ "scale.json": [
+  {
+   "hi": {
+    "float": "0x1.070c97ec05c14p-4"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "-0x1.1b86d49182400p-7"
+   },
+   "metric": "mag_r2",
+   "n_slides": 2,
+   "n_tiles": 45,
+   "r2": {
+    "float": "0x1.f99933c658c74p-5"
+   },
+   "value": {
+    "float": "-0x1.1b86d49182400p-7"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "40x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "40x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "40x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "40x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "40x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "40x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "40x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "40x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "20x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "20x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "20x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "20x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "20x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "20x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "20x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "20x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "10x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "10x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "10x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "10x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "10x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "10x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "10x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "10x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "5x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "5x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "5x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "5x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "5x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "5x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "5x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "5x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "40x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "40x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "40x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "40x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "40x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "40x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "40x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "40x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "20x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "20x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "20x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "20x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "20x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "20x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "20x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "20x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "10x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "10x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "10x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "10x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "10x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "10x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "10x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "10x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "5x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "5x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "5x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "5x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "5x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "5x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "5x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "5x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "hi": {
+    "float": "0x1.a11ae169b84dbp-4"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "-0x1.d85ca15d68f00p-7"
+   },
+   "metric": "mag_r2",
+   "n_slides": 2,
+   "n_tiles": 45,
+   "r2": {
+    "float": "0x1.cdaeec5570874p-5"
+   },
+   "value": {
+    "float": "-0x1.d85ca15d68f00p-7"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "40x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "40x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "40x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "40x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "40x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "40x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "40x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "40x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "20x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "20x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "20x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "20x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "20x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "20x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "20x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "20x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "10x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "10x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "10x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "10x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "10x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "10x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "10x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "10x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "5x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "5x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "5x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "5x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "5x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "5x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "5x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": false,
+   "gallery": "5x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "40x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "40x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "40x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "40x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "40x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "40x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "40x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "40x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "20x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "20x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "20x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "20x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "20x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "20x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "20x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "20x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "10x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "10x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "10x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "10x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "10x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "10x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "10x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "10x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "5x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "5x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "40x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "5x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "5x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "20x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "5x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "5x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "10x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "5x",
+   "hi": {
+    "float": "0x0.0p+0"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x0.0p+0"
+   },
+   "metric": "cross_knn",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "0x0.0p+0"
+   }
+  },
+  {
+   "centered": true,
+   "gallery": "5x",
+   "hi": {
+    "float": "nan"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "nan"
+   },
+   "metric": "cross_retention",
+   "n_slides": 2,
+   "query": "5x",
+   "value": {
+    "float": "nan"
+   }
+  },
+  {
+   "child": "40x",
+   "cos_neighbor": {
+    "float": "0x1.fffffc0000000p-1"
+   },
+   "cos_parent": {
+    "float": "0x1.fffffa0000000p-1"
+   },
+   "hi": {
+    "float": "0x1.8000000000000p-2"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x1.8000000000000p-2"
+   },
+   "metric": "parent_vs_neighbor",
+   "n_pairs": 4,
+   "n_slides": 1,
+   "parent": "10x",
+   "value": {
+    "float": "0x1.8000000000000p-2"
+   }
+  },
+  {
+   "child": "20x",
+   "cos_neighbor": {
+    "float": "0x1.fffffc0000000p-1"
+   },
+   "cos_parent": {
+    "float": "0x1.fffffc0000000p-1"
+   },
+   "hi": {
+    "float": "0x1.399999999999ap-1"
+   },
+   "kind": "cls",
+   "lo": {
+    "float": "0x1.8000000000000p-2"
+   },
+   "metric": "parent_vs_neighbor",
+   "n_pairs": 8,
+   "n_slides": 2,
+   "parent": "5x",
+   "value": {
+    "float": "0x1.0000000000000p-1"
+   }
+  },
+  {
+   "child": "40x",
+   "cos_neighbor": {
+    "float": "0x1.4c7d700000000p-1"
+   },
+   "cos_parent": {
+    "float": "0x1.290c020000000p-1"
+   },
+   "hi": {
+    "float": "0x1.0000000000000p-2"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x1.0000000000000p-2"
+   },
+   "metric": "parent_vs_neighbor",
+   "n_pairs": 4,
+   "n_slides": 1,
+   "parent": "10x",
+   "value": {
+    "float": "0x1.0000000000000p-2"
+   }
+  },
+  {
+   "child": "20x",
+   "cos_neighbor": {
+    "float": "0x1.05141e0000000p-1"
+   },
+   "cos_parent": {
+    "float": "0x1.23a2600000000p-1"
+   },
+   "hi": {
+    "float": "0x1.0000000000000p-1"
+   },
+   "kind": "patch",
+   "lo": {
+    "float": "0x1.0cccccccccccdp-2"
+   },
+   "metric": "parent_vs_neighbor",
+   "n_pairs": 8,
+   "n_slides": 2,
+   "parent": "5x",
+   "value": {
+    "float": "0x1.8000000000000p-2"
+   }
+  }
+ ],
+ "scale_pairs.pt": {
+  "feat": {
+   "cls": {
+    "child": {
+     "sha": "03bf2c2a2cd81c57905eccc2",
+     "shape": [
+      12,
+      64
+     ],
+     "tensor": "torch.float16"
+    },
+    "neighbor": {
+     "sha": "9f030ee799fdf4c5fdb3edf8",
+     "shape": [
+      12,
+      64
+     ],
+     "tensor": "torch.float16"
+    },
+    "parent": {
+     "sha": "05aaf2a2ad820c56cc500b54",
+     "shape": [
+      12,
+      64
+     ],
+     "tensor": "torch.float16"
+    }
+   },
+   "patch": {
+    "child": {
+     "sha": "3809b0708cb8bacf60ed0493",
+     "shape": [
+      12,
+      64
+     ],
+     "tensor": "torch.float16"
+    },
+    "neighbor": {
+     "sha": "4bc821040931fdce859253ae",
+     "shape": [
+      12,
+      64
+     ],
+     "tensor": "torch.float16"
+    },
+    "parent": {
+     "sha": "97233ae97fcd4eb18b5bb45e",
+     "shape": [
+      12,
+      64
+     ],
+     "tensor": "torch.float16"
+    }
+   }
+  },
+  "iters": null,
+  "pairs": {
+   "child": {
+    "array": "int64",
+    "sha": "e12ef05875661afb6fe25121",
+    "shape": [
+     12
+    ]
+   },
+   "child_mag": {
+    "array": "int64",
+    "sha": "a1879b2135492646fdd3baac",
+    "shape": [
+     12
+    ]
+   },
+   "dx": {
+    "array": "int64",
+    "sha": "2ccbd5b441b8b31c7ab429d0",
+    "shape": [
+     12
+    ]
+   },
+   "dy": {
+    "array": "int64",
+    "sha": "1d638b93a973e2678d3fe43e",
+    "shape": [
+     12
+    ]
+   },
+   "left": {
+    "array": "int64",
+    "sha": "6bc80f16892d5e4ba6c7fd90",
+    "shape": [
+     12
+    ]
+   },
+   "neighbor": {
+    "array": "int64",
+    "sha": "ab12778b127ca2f942bfec44",
+    "shape": [
+     12
+    ]
+   },
+   "parent": {
+    "array": "int64",
+    "sha": "b78262765df46a24fe8a8ba7",
+    "shape": [
+     12
+    ]
+   },
+   "parent_mag": {
+    "array": "int64",
+    "sha": "f843edffa8a9ed48c041ba8c",
+    "shape": [
+     12
+    ]
+   },
+   "slide": {
+    "array": "int64",
+    "sha": "3396d1ee73bfce976bd3d103",
+    "shape": [
+     12
+    ]
+   },
+   "top": {
+    "array": "int64",
+    "sha": "485571542cbea16cb11d4875",
+    "shape": [
+     12
+    ]
+   }
+  },
+  "readout": "cls"
+ }
+}

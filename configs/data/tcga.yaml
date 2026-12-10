@@ -1,0 +1,135 @@
+# TCGA 診断スライド（DX）のタイル化レシピ．
+# 実行環境に依存する値（パスなど）は書かない．作業ディレクトリなどは CLI 引数（--work-dir ほか）か，
+# 同じ場所のローカル設定 tcga.local.yaml（paths，download.fstrim_cmd）で与える．
+
+paths: {}
+
+gdc:
+  api_url: https://api.gdc.cancer.gov
+  program: TCGA
+  query_page_size: 3000
+  tss_table_url: https://gdc.cancer.gov/resources-tcga-users/tcga-code-tables/tissue-source-site-codes
+  # SVS ヘッダの取得（Range 要求）．最初の initial_read_bytes で足りなければ追加で読む
+  probe:
+    connections: 64
+    initial_read_bytes: 16384
+    max_description_bytes: 65536
+    tries: 6
+    timeout_s: 60
+    passes: 2
+  # IDC にないスライドの SVS 取得（Range 要求で区切って並列に取る）
+  download:
+    connections: 64
+    chunk_bytes: 8388608
+    tries: 6
+    timeout_s: 120
+
+idc:
+  version: "24.2.2"        # idc-index-data の版（pyproject.toml と合わせる）
+  release_url: https://github.com/ImagingDataCommons/idc-index-data/releases/download
+  bucket_url: https://storage.googleapis.com/idc-open-data
+  streams: 12              # 並列ダウンロード数（8〜16）
+
+masks:
+  zenodo_record: 14041578
+  zenodo_api: https://zenodo.org/api
+  # tar の取得（Range 要求の並列取得．Zenodo は 1 接続あたりが遅いので多く開く）
+  download:
+    connections: 24
+    chunk_bytes: 33554432
+    tries: 8
+    timeout_s: 120
+    busy_s: 120            # この秒数以内に更新されたファイルは，別の取得が書いている途中とみなして触らない
+  # マスクの MPP（µm/px）の候補．スライドごとに，マスクの大きさが レベル 0 の大きさ × MPP0 / MPP に合うものを採る
+  mpps: [1.5, 1.0]
+  # マスクの大きさの許容 = max(size_tolerance_px, size_tolerance_rel × 理論値)．実測の差は 0.1% 未満（最大 39 px）
+  size_tolerance_px: 16
+  size_tolerance_rel: 0.002
+  # マスクの座標（レベル 0 → マスク）の倍率．patch_grid: 512 / int(マスクの MPP / MPP0 × 512)（マスクの大きさが式に合うときだけ．
+  # 合わなければ nominal に戻す），nominal: MPP0 / マスクの MPP
+  geometry: patch_grid
+
+tiles:
+  size: 392
+  jpeg_quality: 90
+  subsampling: "4:2:0"
+  targets: [0.25, 0.5, 1.0, 2.0]   # 目標 MPP（µm/px）．倍率コードは m025 m050 m100 m200
+  upsample_tolerance: 1.10          # MPP0 <= 目標 × この値 のときだけその倍率を作る（拡大はしない）
+  min_tissue_frac: 0.60             # 候補の組織画素割合の下限
+  level_slack: 1.0                  # 読むレベル: mpp0 × 縮小率 <= 目標 × この値 を満たす最も粗いレベル（1.0 = 拡大しない）
+
+allocation:
+  # 倍率ごとの総枚数（事前学習のスライドが対象）．null は取れる分すべて
+  totals:
+    m025: 5000000
+    m050: 10000000
+    m100: 5000000
+    m200: null
+  remainder_salt: moevit-remainder-v1   # 余りを配るスライドの順序
+
+selection:
+  salt: moevit-select-v1                # スライド内のランダム選択の種
+
+holdout:
+  fraction: 0.10
+  min_patients: 10
+  salt: moevit-holdout-v1
+
+shards:
+  target_bytes: 1000000000
+  shuffle_salt: moevit-shuffle-v1       # バッチ内でスライドを混ぜる順序の種
+
+batching:
+  salt: moevit-batch-v1
+  batch_bytes: 400000000000             # 1 バッチの取得バイト数
+  max_raw_batches: 2                    # ディスク上の生データのバッチ数の上限
+  min_free_bytes: 300000000000          # 空きがこれ未満の間は取得を止める
+
+download:
+  fstrim_cmd: ""                        # 生データを消した後に実行する TRIM コマンド．空なら実行しない
+  fstrim_timeout_s: 3600
+  tries: 6                              # IDC の 1 ファイルあたりの試行回数
+  timeout_s: 60                         # 接続・読み出しのタイムアウト
+  chunk_bytes: 4194304                  # 1 度に読む大きさ
+  guard_poll_s: 15                      # 空きが足りないときに見直す間隔
+  slide_passes: 3                       # 取得に失敗したスライド（通信の失敗など，取り直せば直りうるもの）を，バッチの最初の取得のあとに取り直す回数
+  pass_wait_s: [300, 900, 2700]         # 取り直しの前に待つ秒数（回数がこれより多ければ最後の値）．障害が直るのを待つ
+  max_failed_frac: 0.05                 # 取り直した後も失敗が残るスライドがバッチのこの割合を超えたら，バッチを完了にせず止まる（小さなバッチでも 1 枚までは許す）
+
+plan:
+  workers: 24                           # 候補の数え上げ・選択のプロセス数（マスク 1 枚を 1 プロセスが読む）
+
+tiling:
+  workers: 24                           # タイル化のプロセス数（スライドごと）
+  mask_iou_min: 0.5                     # 画像の組織とマスクの非背景の IoU がこれ未満のスライドは mask_misaligned で除外
+  # 位置は合っているがマスクが組織の一部しか覆っていないと IoU は低くなる．null でない値（例 0.85）にすると，IoU が基準未満でも
+  # マスクの非背景の 85% 以上が画像の組織に載っているスライドは通す．null なら IoU だけで判定する
+  mask_precision_min: 0.85              # IoU が基準未満でも，マスクの非背景の 85% 以上が画像の組織に載るスライドは通す
+  max_failed_tile_frac: 0.02            # 読めなかったタイルがこの割合を超えたらスライドごと除外
+  pool_retries: 2                       # ワーカーが落ちたときのプールのやり直し回数（その後は，落ちたとき実行中だったスライドだけを 1 枚ずつ分けて試す）
+  job_timeout_s: 3600                   # 1 枚のスライドの処理がこの秒数を超えて終わらなければ，プールを止めて tile_timeout で除外する（null か 0 で無効）
+  align:
+    min_side: 1000                      # 位置合わせの検査に使うレベル: 長辺がこれ以上の最も粗いレベル
+    max_side: 4096                      # それより大きければ帯ごとに読んで縮める
+    thumb_side: 800                     # 報告用のサムネイルの長辺
+    max_bg_spread: 80                   # 背景（明るい 10%）の色の成分の差がこれを超えたら color_check_failed で除外（正常は 20 前後）
+    # IoU の判定に使う画像の組織の求め方．既定は 3 通り（sat: 彩度の大津の二値化，hue: 色相がピンク〜紫の画素に絞る，loose: hue のしきい値を半分にする）の最大．
+    # [sat] にすると彩度の大津の二値化だけで判定する（3 通りの値は，どちらにしても slides.parquet の align_iou_* に残る）
+    variants: [sat, hue, loose]
+    pen_free: true                      # IoU が基準未満のとき，ペン（値 4）を除いたマスクでも比べる．false なら比べない（彩度だけの規則のとき）
+    # recall の規則．null でない値（例 0.95）にすると，IoU が基準未満で mask_precision_min でも通らないスライドのうち，画像の組織の 95% 以上を
+    # マスクの非背景が覆っているものを通す（脂肪や薄い染色を画像の組織の検出が取りこぼすと，マスクの非背景の precision も IoU も低くなる）．
+    # 確かめるのはマスクが画像の組織を覆っていることだけで，覆う範囲のうち画像の組織でない部分が組織かガラスかは見ない．大きくずれたマスクは画像の組織を
+    # 覆わないので recall が低いが，画像の組織が小さくマスクがそれより広いと，別のスライドのマスクや少しずれたマスクでも recall は高くなる．
+    # recall は検査の範囲の大半を非背景にしたマスクでも高くなるので，次の 2 つも満たすものだけを通す．null なら無効（この 3 項目は recipe に載らない）
+    recall_min: 0.95                    # 上の 2 つで通らないスライドのうち，画像の組織の 95% 以上をマスクの非背景が覆うものを通す
+    recall_precision_floor: 0.03        # マスクの非背景の precision（画像の組織に載る割合）がこれ以上
+    recall_max_mask_frac: 0.80          # マスクの非背景が，検査の範囲（マスクが処理した領域）のこの割合以下
+
+progress:
+  milestones: [25, 50, 75, 100]
+
+report:
+  grid: 8                               # 倍率ごとのサンプル画像の格子（grid × grid）
+  tile_px: 192                          # 格子の 1 枚の表示の大きさ
+  overlay_slides: 3                     # マスクと選択枠の重ね合わせを作るスライド数

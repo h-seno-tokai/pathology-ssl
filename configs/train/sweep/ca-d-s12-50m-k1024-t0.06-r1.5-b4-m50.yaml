@@ -1,0 +1,41 @@
+# CAPI 型の探索の 1 本．組み合わせ: K 1024，teacher の温度 0.06，比 1.5，4×4 の塊を無作為＋roll で 50% を隠す．
+# 予測は全体の 256 位置の 20%（51 個），C と g の長さは 1 に固定，クラスタリングの weight decay は 0，学習率は本体の 0.5/√384 倍．
+# base.yaml に重ねて使う（pathssl-train run --config configs/train/base.yaml --config configs/train/sweep/ca-d-s12-50m-k1024-t0.06-r1.5-b4-m50.yaml）．
+# 共通: ViT-S/14，50M サンプル，バッチ 256，Sinkhorn-Knopp はバッチの全トークン（sk_groups 1），drop_path 0，学習率 2.5e-4，
+# weight decay 0.0125，teacher の係数 (1 − 8 × 学習率)^(1/64)，5M ごとに軽い評価（データは mmap）．
+# 書いていないキーは base.yaml のまま．
+name: CA-D-S12-50M-K1024-T0.06-R1.5-B4-M50
+model:
+  drop_path: 0.0
+mask:
+  kind: random_squares
+  mask_ratio: 0.5
+  block_size: 4
+  roll: true
+query:
+  select: first
+  count: int
+  ratio: 0.2
+  base: total
+ca:
+  n_clusters: 1024
+  sk_groups: 1
+  temp_teacher: 0.06
+  temp_student: 0.09
+  fix_centroid_norm: true
+  fix_head_g: true
+  centroid_wd_scale: 0.0
+  centroid_lr_scale: 0.025516
+optim:
+  batch_size: 256
+  total_samples: 50000000
+  lr: 0.00025
+  fixed_weight_decay: 0.0125
+  ema_lr_scale: 8.0
+  ema_lr_power: 0.015625
+log:
+  probe_extra_every: 5000000
+  keep_full_every: null
+  offload: false
+probe_extra:
+  mmap: true

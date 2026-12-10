@@ -1,0 +1,10 @@
+# 試験の入力の学習の設定（configs/train/base.yaml を重ねず，型の既定値に重ねる）．
+version: 2
+name: MR18
+optim: {grad_checkpointing: 4}
+log: {sched_record: all}
+probe_extra: {label_mag: 40x}
+ssl: {method: dino}
+model: {preset: MR18, pos: learned, rope_max_freq: null, rope_min_freq: null, rope_register_coords: null, rope_scale_reg_to_visible: null,
+  norm: sandwich, layerscale: 1.0}
+mask: {kind: ibot}

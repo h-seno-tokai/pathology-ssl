@@ -1,0 +1,18 @@
+{
+ "cls": {
+  "sha": "ca19ae0c6eba43f914b7003b",
+  "shape": [
+   2,
+   64
+  ],
+  "tensor": "torch.float32"
+ },
+ "mean": {
+  "sha": "23b5eedc604423736f2fca0c",
+  "shape": [
+   2,
+   64
+  ],
+  "tensor": "torch.float32"
+ }
+}

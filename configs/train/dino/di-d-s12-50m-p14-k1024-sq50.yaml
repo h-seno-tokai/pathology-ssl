@@ -1,0 +1,57 @@
+# DINO と iBOT の ViT-S/14，50M サンプル．CAPI 型の探索の 1 本（configs/train/base.yaml に
+# configs/train/sweep/ca-d-s12-50m-k1024-t0.03-r1.5-b4-m50.yaml を重ねたもの）と比べるため，backbone，位置，隠し方，
+# プロトタイプの数を CAPI 型にそろえた．土台は同じディレクトリの base.yaml（前の DINO の ViT-S/16 の 50M の設定）で，
+# ここに書いたキーが上書きする．pathssl-train run --config configs/train/dino/di-d-s12-50m-p14-k1024-sq50.yaml
+#
+# CAPI 型にそろえた所:
+# - backbone: パッチ 14，RMSNorm（最後の正規化は重みなし），bias・LayerScale なし，xavier の初期化，register 16，drop_path 0．
+# - 位置: 2 次元の RoPE（configs/train/base.yaml と同じ値）．学習する絶対位置は持たない．CLS は原点に置く（回さない）．
+# - プロトタイプの数 1,024（DINO と iBOT の head とも）．
+# - 隠し方: iBOT と CAPI 型の間．大きいクロップ 2 枚それぞれを確率 0.5 で隠し，隠すクロップは 4 × 4 の塊を無作為に置き roll，
+#   位置の 50%．
+# - バッチ 256，50M サンプル．途中の評価と teacher の保存の間隔．
+#
+# DINO の方法として残した所（base.yaml の値）:
+# - 大きいクロップ 2 枚（224）と小さいクロップ 8 枚（98．パッチ 14 で 7 × 7），色の揺らぎ．
+# - CLS の DINO の損失と iBOT の損失（別々の head），隠し用のトークン，温度，KoLeo，最初の 1% は head の最後の層を固定．
+# - 最適化（学習率 5e-4，予定，weight decay 0.04 → 0.4，teacher の係数 0.996 → 1，betas，勾配の切り詰め 3.0）．
+#
+# DINOv2 にならった所: teacher の割り当てを centering から Sinkhorn-Knopp（3 回）にした．
+name: DI-D-S12-50M-P14-K1024-SQ50
+model:
+  patch: 14
+  registers: 16
+  norm_kind: rmsnorm
+  final_norm_affine: false
+  bias: false
+  use_layerscale: false
+  init: xavier
+  drop_path: 0.0
+  pos: rope2d
+  rope_coords: pixel
+  rope_ref_size: 224
+  rope_max_freq: 6.0
+  rope_min_freq: 6.0e-4
+  rope_register_coords: edge
+  rope_scale_reg_to_visible: true
+  rope_cls_coords: origin
+ssl:
+  out_dim: 1024
+  teacher_norm: sinkhorn
+  sinkhorn_iters: 3
+mask:
+  kind: ibot_squares
+  prob: 0.5
+  mask_ratio: 0.5
+  block_size: 4
+  roll: true
+augment:
+  local_size: 98
+log:
+  probe_every: 1000000
+  probe_extra_every: 5000000
+  ckpt_every: 1000000
+  keep_full: 2
+  teacher_every: 5000000
+probe_extra:
+  mmap: true

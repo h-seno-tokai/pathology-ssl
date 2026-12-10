@@ -1,0 +1,73 @@
+# 実験出力・ログ
+/logs
+/outputs
+/runs
+/wandb
+*.log
+events.out.tfevents.*
+
+# データ・学習済み重み
+/data
+/checkpoints
+*.tar
+*.tar.*
+*.tgz
+*.parquet
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.npy
+*.npz
+*.h5
+*.hdf5
+
+# WSI
+*.svs
+*.tif
+*.tiff
+*.ndpi
+*.vms
+*.vmu
+*.scn
+*.mrxs
+*.bif
+*.svslide
+*.czi
+*.dcm
+*.isyntax
+Slidedat.ini
+Index.dat
+Data*.dat
+
+# 環境変数・認証情報
+.env
+.envrc
+*.secret
+credentials*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+/build/
+/dist/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+condaenv.*.requirements.txt
+
+# OS・エディタ・ツール
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# ローカル設定
+*.local.yaml
+
+# 試験の小さなデータは追跡する
+!/tests/fixtures/**/*.tar
+!/tests/fixtures/**/*.parquet

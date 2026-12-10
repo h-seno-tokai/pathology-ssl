@@ -1,0 +1,196 @@
+{
+ "batch": {
+  "geo": {
+   "sha": "64d31197c156493e638914b6",
+   "shape": [
+    2,
+    21,
+    3
+   ],
+   "tensor": "torch.float32"
+  },
+  "kind": {
+   "sha": "677c9fe94eb1ffb20bb9e22b",
+   "shape": [
+    2,
+    21
+   ],
+   "tensor": "torch.int64"
+  },
+  "layer": {
+   "sha": "039ae7db9d794d4006e2f47e",
+   "shape": [
+    2,
+    21
+   ],
+   "tensor": "torch.int64"
+  },
+  "pad": {
+   "sha": "eb703d369b79c725fe60d177",
+   "shape": [
+    2,
+    21
+   ],
+   "tensor": "torch.bool"
+  },
+  "x": {
+   "sha": "b5ec5298635b46dcbbaaacd4",
+   "shape": [
+    2,
+    21,
+    192
+   ],
+   "tensor": "torch.float16"
+  }
+ },
+ "pool": {
+  "geo": {
+   "sha": "77133f431d5e12dd850002c0",
+   "shape": [
+    3,
+    3,
+    3
+   ],
+   "tensor": "torch.float32"
+  },
+  "kind": {
+   "sha": "54068cd44bbabfd0e310a2a9",
+   "shape": [
+    3,
+    3
+   ],
+   "tensor": "torch.int64"
+  },
+  "layer": {
+   "sha": "5923834e3f8afd0266078e85",
+   "shape": [
+    3,
+    3
+   ],
+   "tensor": "torch.int64"
+  },
+  "pad": {
+   "sha": "3e7077fd2f66d689e0cee6a7",
+   "shape": [
+    3,
+    3
+   ],
+   "tensor": "torch.bool"
+  },
+  "x": {
+   "sha": "7f0e4b7fc21c1ec70aaf99c5",
+   "shape": [
+    3,
+    3,
+    192
+   ],
+   "tensor": "torch.float16"
+  }
+ },
+ "run": {
+  "curves": {
+   "frame": [
+    "fold",
+    "inner",
+    "epoch",
+    "loss",
+    "macro_f1",
+    "macro_f1_tta"
+   ],
+   "rows": 6,
+   "sha": "f89316225504bac26d3fc513"
+  },
+  "folds": {
+   "frame": [
+    "fold",
+    "n",
+    "epochs",
+    "inner_macro_f1_tta",
+    "accuracy",
+    "macro_f1",
+    "accuracy_tta",
+    "macro_f1_tta"
+   ],
+   "rows": 1,
+   "sha": "2f298fa6f522dbbc0b446e14"
+  },
+  "nuclei": {
+   "frame": [
+    "image",
+    "nucleus",
+    "case",
+    "fold",
+    "label",
+    "pred",
+    "pred_tta",
+    "p_a",
+    "p_b",
+    "p_c",
+    "p_d",
+    "ptta_a",
+    "ptta_b",
+    "ptta_c",
+    "ptta_d"
+   ],
+   "rows": 3,
+   "sha": "a865426f657206876a1c27f6"
+  }
+ },
+ "tokens": {
+  "feats.npy": {
+   "bytes": "19867ff6f8c978e333211d50"
+  },
+  "meta.npz": {
+   "geo": {
+    "array": "float32",
+    "sha": "8ed8b4721f6acd010bc0af9f",
+    "shape": [
+     600,
+     3
+    ]
+   },
+   "grid": {
+    "array": "int64",
+    "sha": "18d8d609947c6b82b9607704",
+    "shape": [
+     1
+    ]
+   },
+   "kind": {
+    "array": "int8",
+    "sha": "1b9663f84a184038cfba9628",
+    "shape": [
+     600
+    ]
+   },
+   "n_prefix": {
+    "array": "int64",
+    "sha": "35be322d094f9d154a8aba47",
+    "shape": [
+     1
+    ]
+   },
+   "nucleus": {
+    "array": "int64",
+    "sha": "90cf9c0bcf89d27fbccf3af8",
+    "shape": [
+     96
+    ]
+   },
+   "sample_off": {
+    "array": "int64",
+    "sha": "553dd15052afec67be465fdc",
+    "shape": [
+     97
+    ]
+   },
+   "view": {
+    "array": "int64",
+    "sha": "6d686fc0347f3af9bb53a500",
+    "shape": [
+     96
+    ]
+   }
+  }
+ }
+}

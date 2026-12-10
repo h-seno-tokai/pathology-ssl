@@ -1,0 +1,25 @@
+# =============================================================================
+# 公開ベンチマーク（eva）の conda 環境．学習の環境（environment.yml）とは分ける
+#   作成: PYTHONNOUSERSITE=1 conda env create -f environments/eva.yml
+#   続けて: pip install -e .（pathssl を入れる．pathssl は eva を import しない）
+#   torch は学習の環境と同じ版にする
+# =============================================================================
+name: pathssl-eva
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+    - torch==2.14.0
+    - torchvision==0.29.0
+    - kaiko-eva[vision]==0.4.2
+    # 設定を読める版に固定する（jsonargparse は 4.36 より前だと python 3.12.15 の argparse と合わず，新しすぎると eva の設定を読めない．ほかは eva 0.4.2 の pdm.lock の版）
+    - jsonargparse[omegaconf]==4.42.0
+    - omegaconf==2.3.0
+    - lightning==2.4.0
+    - torchmetrics==1.6.0
+
+# ユーザーサイト（~/.local）のパッケージが環境内のものより優先されないようにする
+variables:
+  PYTHONNOUSERSITE: "1"

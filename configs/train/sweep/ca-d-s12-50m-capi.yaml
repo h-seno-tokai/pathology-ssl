@@ -1,0 +1,39 @@
+# CAPI 型の探索の 1 本．忠実な再現: K 16,384，温度 0.06・0.12，逆ブロック＋roll 65%，
+# 予測は隠した位置の 5%，C と g は学習，warmup 10%．
+# base.yaml に重ねて使う（pathssl-train run --config configs/train/base.yaml --config configs/train/sweep/ca-d-s12-50m-capi.yaml）．
+# 共通: ViT-S/14，50M サンプル，バッチ 256，Sinkhorn-Knopp はバッチの全トークン（sk_groups 1），drop_path 0，学習率 2.5e-4，
+# weight decay 0.0125，teacher の係数 (1 − 8 × 学習率)^(1/64)，5M ごとに軽い評価（データは mmap）．
+# 書いていないキーは base.yaml のまま．
+name: CA-D-S12-50M-CAPI
+model:
+  drop_path: 0.0
+mask:
+  kind: inverse_capi
+  mask_ratio: 0.65
+  roll: true
+query:
+  select: first
+  count: int
+  ratio: 0.05
+  base: hidden
+ca:
+  n_clusters: 16384
+  sk_groups: 1
+  temp_teacher: 0.06
+  temp_student: 0.12
+  fix_centroid_norm: false
+  fix_head_g: false
+optim:
+  batch_size: 256
+  total_samples: 50000000
+  lr: 0.00025
+  fixed_weight_decay: 0.0125
+  ema_lr_scale: 8.0
+  ema_lr_power: 0.015625
+  warmup: 0.1
+log:
+  probe_extra_every: 5000000
+  keep_full_every: null
+  offload: false
+probe_extra:
+  mmap: true
